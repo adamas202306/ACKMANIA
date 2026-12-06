@@ -26,7 +26,8 @@ ComfyUI가 설치되어 정상 실행되는 환경에서 시작하세요.
 
 ## 워크플로 맵
 
-<img width="1198" height="1127" alt="workflow_ex" src="https://github.com/user-attachments/assets/dc1a6f98-2851-4460-97da-de20456e608f" />
+<img width="1280" height="592" alt="workflow" src="https://github.com/user-attachments/assets/f0f2cdea-1e3f-442b-896e-c7e311140491" />
+
 
 
 적용 단계는 매우 단순합니다.
