@@ -28,11 +28,10 @@ ComfyUI가 설치되어 정상 실행되는 환경에서 시작하세요.
 
 <img width="1280" height="592" alt="workflow" src="https://github.com/user-attachments/assets/f0f2cdea-1e3f-442b-896e-c7e311140491" />
 
-
-
 적용 단계는 매우 단순합니다.
-Positive Prompt와 함께 사용하며, join strings / Text Concatenate 노드를 이용해 단일 프롬프트로 묶은 뒤 Clip Text Encoding 노드로 입력하시면 됩니다.
+ACKMAN Text Box 를 기준으로 3개의 asset select nodes와 Camera Angle View node를 입력에 연결하고, 출력선은 ACKMAN Translate Text Node 와 연결한 뒤 Positive Prompt로  Clip Text Encoding 노드에 입력하시면 됩니다.
 
+## ACKMAN Camera Angle View.
 ### 주요 기능
 
 카메라를 가정하여 촬영 현장에서의 구도/각도/피사체와의 거리 등을 설정할 수 있습니다.
@@ -75,16 +74,48 @@ Positive Prompt와 함께 사용하며, join strings / Text Concatenate 노드�
 <img width="848" height="1184" alt="k_0_05" src="https://github.com/user-attachments/assets/8cf9e3d1-d734-4f3d-bd5a-7ea11f4bdc52" />
 
 
-## 릴리즈 v0.3.0 수정
+### 주요 수정내용
+- 명칭 변경: ACKMAN 카메라 앵글 뷰(ACKMAN Camera Angle View)
+- 카메라 구도, 각도, 방향, 초점 거리 계산 알고리즘 개선
+- 'Focus On...' 옵션 추가
+- 노드 활성화/비활성화(On/Off) 토글 버튼 추가
 
-v0.2.0 에서 앵글 조정 시 '거리감'이 되었다 안되었다 하는 문제가 있었습니다.
-Krea2 관련 자료를 찾아봐도 명확한 기준이 없고, 프롬프트 작성자 마다 피사체의 크기를 어떻게 설정하는지 알 수가 없어서 피사체 유형 별 기준값에 대하여 거리에 따른 축소/확대 정도를 캔버스(화면) 내 피사체가 차지하는 비율을 조정하는 방식으로 수정했습니다.
-마찬가지로, 매크로 모드를 추가했습니다.  =>  매크로 모드는 작성하시는 프롬프트에서 상반신 또는 특정 부위나 지점을 명확히 선언하는 경우에 적용이 잘 됩니다.
+## ACKMAN Asset Selector Series.
+### 주요 기능
+img: asset_selector.webp
 
+#### [1] ACKMAN Profile Asset Selector.
+- 체형 / 헤어스타일/ 의복 / 피부 상태 / 표정 등의 캐릭터 속성 지원.
+  > 에셋 편집기능을 포함하고 있으며, 각 카테고리 별로 1개의 asset 선택 가능.
+- 노드 On/Off 토글 버튼 지원.
+#### [2] ACKMAN Pose Asset Selector.
+- 개인 별 또는 2인 커플 기준으로 캐릭터 포즈 설정 지원.
+  > 에셋 편집기능을 포함하고 있으며, 각 카테고리 별로 1개의 asset 선택 가능.
+- 노드 On/Off 토글 버튼 지원.
+#### [3] ACKMAN Scene & Light Selector.
+- 배경 / 조명 / 기타 효과 등의 설정 지원.
+  > 에셋 편집기능을 포함하고 있으며, 각 카테고리 별로 1개의 asset 선택 가능.
+- 노드 On/Off 토글 버튼 지원.
+
+## ACKMAN Text Box.
+### 주요 기능
+img: text_box.webp
+- 5개의 서로 다른 섹션에서 작성된 프롬프트를 하나로 통합 (캐릭터 중심 또는 분위기 중심 중 선택 가능)
+  > 샷 유형(일반, 클로즈업, 전신, 전경)을 선택하여 특정 가중치 적용 가능
+
+## ACKMAN Translate Text Node.
+### 주요 기능
+img: translate.webp
+- 입력창에 작성된 텍스트를 지정된 언어로 번역 지원 => 지원 번역기: DeepL API / 로컬 호스트(Ollama, llama.cpp)
+- 로컬 호스트 기반 번역기 사용 시, 여러 개의 시스템 프롬프트를 등록하고 선택적으로 LLM에 주입 가능 
+  >이를 통해 단순 번역을 넘어 이미지 프롬프트 생성과 같은 작업도 수행가능)
+- 여러 언어가 섞인 문장의 경우(그중 하나가 목표 언어와 일치할 때), 시스템은 번역이 필요한 부분만을 식별하여 번역 엔진으로 전달해 번역 속도를 높이고, 번역 크레딧 부담을 줄임.
+- 문장 번역을 선택적으로 재사용하는 기능 제공. 
+  > 이미 처리된 문장에 대해 동일한 번역 요청이 다시 들어올 경우, 새로 처리하는 대신 캐시된 번역 결과를 불러오므로 응답 속도가 훨씬 빠름.
 
 ## 만든 이유
 
-이 노드들은 ComfyUI를 사용해 이미지 생성 과정에서 화면 구도 조정이 매우 번거롭고, 불편해서 좀더 쉽게 직관적으로 설정할 수 있도록 하기 위해서 만들어졌습니다. 제 노트북 사양이 좋지 못해서 Krea2 에 맞춰 개발한 첫번째 노드입니다. ZTB, Qwen Image, Flux 에도 적용 가능하도록 하였지만 첫 작업이라 예쁘지는 않습니다.
+이 노드들은 ComfyUI를 사용해 이미지 생성 과정에서 화면 구도 조정이 매우 번거롭고, 매번 캐릭터와 배경 설정이 불편해서 좀더 쉽게 직관적으로 설정할 수 있도록 하기 위해서 만들어졌습니다. 제 노트북 사양이 좋지 못해서 Krea2 에 맞춰 개발한 첫번째 노드입니다. ZTB, Qwen Image, Flux 에도 적용 가능하도록 하였지만 첫 작업이라 예쁘지는 않습니다.
 
 ## 라이선스
 
@@ -95,4 +126,5 @@ ACKMAN 소유 노드, 문서, 예시, 워크플로우, 프로젝트 내 에셋 �
 ## 링크
 
 - YouTube: https://www.youtube.com/@heres_ackman
-- GitHub: https://github.com/adamas202306/camera-angle-view
+- GitHub: https://github.com/adamas202306/ACKMANIA/
+- Blog: https://ackman.tistory.com/
