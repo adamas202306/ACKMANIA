@@ -80,7 +80,8 @@ By simulating a camera, you can set the composition, angle, and distance from th
 
 ## ACKMAN Asset Selector Series.
 ### Key Features
-img: asset_selector.webp
+<img width="1899" height="819" alt="asset_series" src="https://github.com/user-attachments/assets/41d7024b-0ef5-4ef7-a275-6af195ae2fe2" />
+
 
 #### [1] ACKMAN Profile Asset Selector.
 - Supports character attributes such as body type, hairstyle, clothing, skin condition, and facial expressions.
@@ -97,13 +98,15 @@ img: asset_selector.webp
 
 ## ACKMAN Text Box.
 ### Key Features
-img: text_box.webp
+<img width="758" height="720" alt="text_box" src="https://github.com/user-attachments/assets/608883e4-3426-49a2-915f-70fb05755588" />
+
 - Combines prompts written in 5 different sections into a single prompt (choose between character-focused or atmosphere-focused)
   > You can apply specific weights by selecting a shot type (general, close-up, full-body, foreground)
 
 ## ACKMAN Translate Text Node.
 ### Key Features
-img: translate.webp
+<img width="786" height="720" alt="translate" src="https://github.com/user-attachments/assets/aafa3fa5-125d-419d-9285-e762bd7ab1fa" />
+
 - Translates text entered in the input field into a specified language => Supported translation services: DeepL API / Local host (Ollama, llama.cpp)
 - When using a local host-based translator, multiple system prompts can be registered and optionally fed into the LLM 
   >This enables tasks beyond simple translation, such as generating image prompts)
