@@ -82,7 +82,8 @@ ACKMAN Text Box 를 기준으로 3개의 asset select nodes와 Camera Angle View
 
 ## ACKMAN Asset Selector Series.
 ### 주요 기능
-img: asset_selector.webp
+<img width="1899" height="819" alt="asset_series" src="https://github.com/user-attachments/assets/aef184d8-583b-4f88-9846-86d0f258411f" />
+
 
 #### [1] ACKMAN Profile Asset Selector.
 - 체형 / 헤어스타일/ 의복 / 피부 상태 / 표정 등의 캐릭터 속성 지원.
@@ -99,13 +100,15 @@ img: asset_selector.webp
 
 ## ACKMAN Text Box.
 ### 주요 기능
-img: text_box.webp
+<img width="758" height="720" alt="text_box" src="https://github.com/user-attachments/assets/0818b27b-f13b-40aa-aac3-b1114bff15d5" />
+
 - 5개의 서로 다른 섹션에서 작성된 프롬프트를 하나로 통합 (캐릭터 중심 또는 분위기 중심 중 선택 가능)
   > 샷 유형(일반, 클로즈업, 전신, 전경)을 선택하여 특정 가중치 적용 가능
 
 ## ACKMAN Translate Text Node.
 ### 주요 기능
-img: translate.webp
+<img width="786" height="720" alt="translate" src="https://github.com/user-attachments/assets/e7e26876-7ee0-4f3d-b529-326d920ccee6" />
+
 - 입력창에 작성된 텍스트를 지정된 언어로 번역 지원 => 지원 번역기: DeepL API / 로컬 호스트(Ollama, llama.cpp)
 - 로컬 호스트 기반 번역기 사용 시, 여러 개의 시스템 프롬프트를 등록하고 선택적으로 LLM에 주입 가능 
   >이를 통해 단순 번역을 넘어 이미지 프롬프트 생성과 같은 작업도 수행가능)
