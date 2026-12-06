@@ -669,7 +669,7 @@ NODE_CLASS_MAPPINGS = {
     "CameraPromptJoinInspect": CameraPromptJoinInspect,
 }
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "CameraAngleView": "ACKMANIA Camera Angle View",
+    "CameraAngleView": "ACKMAN Camera Angle View",
     "CameraPromptJoinInspect": "Camera Prompt Join & Inspect",
 }
 WEB_DIRECTORY = "./web"
