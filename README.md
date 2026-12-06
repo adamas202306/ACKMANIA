@@ -1,4 +1,5 @@
-[한국어]  [English]
+[한국어]  <a href="README_en.md">[English]</a>
+
 # ACKMANIA node pack
 [Custom node for ComfyUI] Supports adjustment of camera angle and Variable Tips.
 <p align="center">
