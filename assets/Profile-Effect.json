@@ -1,0 +1,47 @@
+[
+  {
+    "IDX": "SLFX_001",
+    "CAT": "Effect",
+    "SUB": "Sweat",
+    "KOR": "피부 위 땀방울",
+    "ENG": "Droplets of sweat on the skin",
+    "DESC": "skin texture glistening with fine beads of sweat, subtle moist sheen on skin, natural damp perspiration, glistening skin, soft light reflecting on sweat droplets.",
+    "IMG": "SLFX_001.png"
+  },
+  {
+    "IDX": "SLFX_002",
+    "CAT": "Effect",
+    "SUB": "Moist_Up",
+    "KOR": "촉촉한 입술",
+    "ENG": "Moist lips",
+    "DESC": "Her lips with a moist glossy sheen, glistening lip texture, hydrated juicy lips, subtle shine on her lip surface, realistic wet lip highlights.",
+    "IMG": "SLFX_002.png"
+  },
+  {
+    "IDX": "SLFX_004",
+    "CAT": "Effect",
+    "SUB": "Sweat",
+    "KOR": "이마 위 땀방울",
+    "ENG": "sweat on the forehead",
+    "DESC": "heavy prominent sweat drops running down the forehead, distinct glistening perspiration droplets on the brow.",
+    "IMG": "SLFX_004.png"
+  },
+  {
+    "IDX": "SLFX_005",
+    "CAT": "Effect",
+    "SUB": "Tear",
+    "KOR": "눈물 뚝뚝",
+    "ENG": "Drop Tears",
+    "DESC": "clear water drops trickling down her cheek, clean thin water tracks glistening on her skin, natural watery tear running down without viscosity.",
+    "IMG": "SLFX_005.webp"
+  },
+  {
+    "IDX": "SLFX_006",
+    "CAT": "Effect",
+    "SUB": "Tear",
+    "KOR": "눈물 흥건",
+    "ENG": "Profuse tears",
+    "DESC": "pure clear water welling in her eyes, clean wet moisture glistening on her lower eyelashes, transparent watery gaze with no viscous residue.",
+    "IMG": "SLFX_006.webp"
+  }
+]

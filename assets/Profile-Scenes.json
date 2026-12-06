@@ -1,0 +1,947 @@
+[
+  {
+    "IDX": "SLSB_001",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "거실",
+    "ENG": "Living Room",
+    "DESC": "photorealistic living room background, comfortable home interior, sofa and warm practical decor, natural window light, clean everyday setting. ",
+    "IMG": "SLSB_001.webp"
+  },
+  {
+    "IDX": "SLSB_002",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "침실",
+    "ENG": "Bedroom",
+    "DESC": "photorealistic bedroom background, simple bed and calm room decor, soft natural light, realistic home interior. ",
+    "IMG": "SLSB_002.webp"
+  },
+  {
+    "IDX": "SLSB_003",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "주방(부엌)",
+    "ENG": "Kitchen",
+    "DESC": "photorealistic kitchen background, clean home kitchen, counters and cabinets, practical indoor lighting, realistic everyday interior. ",
+    "IMG": "SLSB_003.webp"
+  },
+  {
+    "IDX": "SLSB_004",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "욕실",
+    "ENG": "Bathroom",
+    "DESC": "photorealistic bathroom background, clean residential bathroom, tiles and mirror, soft indoor lighting, realistic private interior. ",
+    "IMG": "SLSB_004.webp"
+  },
+  {
+    "IDX": "SLSB_005",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "샤워룸",
+    "ENG": "Shower Room",
+    "DESC": "photorealistic shower room background, clean tiled shower space, glass and bathroom fixtures, soft realistic lighting. ",
+    "IMG": "SLSB_005.webp"
+  },
+  {
+    "IDX": "SLSB_006",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "다이닝 룸",
+    "ENG": "Dining Room",
+    "DESC": "photorealistic dining room background, dining table and chairs, clean home interior, balanced indoor lighting. ",
+    "IMG": "SLSB_006.webp"
+  },
+  {
+    "IDX": "SLSB_007",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "호텔 룸",
+    "ENG": "Modern Hotel",
+    "DESC": "photorealistic modern hotel room background, clean upscale interior, bed and soft ambient lighting, realistic travel setting. ",
+    "IMG": "SLSB_007.webp"
+  },
+  {
+    "IDX": "SLSB_008",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "까페",
+    "ENG": "Café",
+    "DESC": "photorealistic cafe background, cozy coffee shop interior, tables and warm lighting, realistic everyday location. ",
+    "IMG": "SLSB_008.webp"
+  },
+  {
+    "IDX": "SLSB_009",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "사무실",
+    "ENG": "Office",
+    "DESC": "photorealistic office background, modern workplace interior, desks and clean business setting, balanced indoor light. ",
+    "IMG": "SLSB_009.webp"
+  },
+  {
+    "IDX": "SLSB_010",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "숲길",
+    "ENG": "forest path",
+    "DESC": "photorealistic forest path background, green woodland trail, mossy trees and natural sunlight, calm outdoor nature setting. ",
+    "IMG": "SLSB_010.webp"
+  },
+  {
+    "IDX": "SLSB_011",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "해변",
+    "ENG": "beach",
+    "DESC": "beach background, sand, ocean, bright natural daylight. ",
+    "IMG": "SLSB_011.webp"
+  },
+  {
+    "IDX": "SLSB_012",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "열대 해변",
+    "ENG": "tropical beach",
+    "DESC": "tropical beach background, white sand, blue ocean, palm trees, bright resort atmosphere. ",
+    "IMG": "SLSB_012.webp"
+  },
+  {
+    "IDX": "SLSB_013",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "바닷가 오두막 베란다",
+    "ENG": "oceanfront cottage veranda",
+    "DESC": "oceanfront cottage veranda background, sea view, wooden deck, calm resort atmosphere. ",
+    "IMG": "SLSB_013.webp"
+  },
+  {
+    "IDX": "SLSB_014",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "해변 방갈로 객실",
+    "ENG": "beach bungalow room",
+    "DESC": "beach bungalow room background, wooden interior, ocean light, relaxed tropical resort mood. ",
+    "IMG": "SLSB_014.webp"
+  },
+  {
+    "IDX": "SLSB_015",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "리조트 수영장",
+    "ENG": "resort swimming pool ",
+    "DESC": "resort swimming pool background, clear blue water, poolside chairs, bright vacation atmosphere. ",
+    "IMG": "SLSB_015.webp"
+  },
+  {
+    "IDX": "SLSB_016",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "공용 수영장",
+    "ENG": "public swimming pool",
+    "DESC": "public swimming pool background, blue pool lanes, tiled floor, clean daytime facility atmosphere. ",
+    "IMG": "SLSB_016.webp"
+  },
+  {
+    "IDX": "SLSB_017",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "온돌 방 A",
+    "ENG": "Korean Ondol A",
+    "DESC": "an empty traditional rural Korean ondol room, polished amber-toned oiled paper floor (jangpan) with a soft glossy sheen, a classic brass-fitted wooden storage chest (bandaji) against the wall, neatly folded silk embroidered quilt in the corner, translucent Changho paper sliding screen doors open slightly to a quiet misty courtyard, warm morning sunlight streaming in, casting geometric grid shadows across the floor, subtle dust motes floating in the peaceful air,",
+    "IMG": "SLSB_017.webp"
+  },
+  {
+    "IDX": "SLSB_018",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "온돌 방 B",
+    "ENG": "Korean Ondol B",
+    "DESC": "traditional Korean translucent Changho paper sliding doors, casting sharp lattice grid shadows on a smooth amber-hued oiled paper floor (jangpan), fine paper grain texture visible, warm ambient glow, minimalist static scene, peaceful and meditative atmosphere.",
+    "IMG": "SLSB_018.webp"
+  },
+  {
+    "IDX": "SLSB_019",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "대청마루",
+    "ENG": "Daecheongmaru",
+    "DESC": "an empty open wooden hall (daecheongmaru) of a traditional Korean hanok house, polished natural dark pine wood floorboards showing rich grain patterns, open wooden pillars framing the view of a quiet green courtyard, a traditional low tea table (soban) and a woven straw seat cushion (bangseok) resting quietly on the wooden floor, warm afternoon sunlight filtering under the tiled eaves, casting soft linear pillar shadows across the maru, peaceful and airy traditional Korean architectural scene.",
+    "IMG": "SLSB_019.webp"
+  },
+  {
+    "IDX": "SLSB_020",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "마당 위 평상",
+    "ENG": "Wooden Bench",
+    "DESC": "a traditional wide wooden platform bench (pyeongsang) placed in the middle of a peaceful rural Korean yard with packed earth ground, a natural straw mat laid across the top of the weathered wooden bench, a brass kettle and ceramic cups resting on one corner, soft dappled sunlight filtering through the leaves of a large persimmon tree above, creating moving leaf shadows on the wooden surface, countryside summer nostalgia.",
+    "IMG": "SLSB_020.webp"
+  },
+  {
+    "IDX": "SLSB_021",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "전원주택의 정원",
+    "ENG": "Country House Garden",
+    "DESC": "a lush manicured green lawn garden of a modern rural country house, dark basalt stone boundary walls (doldam) framing the edges, colorful wild flower beds and neat stepping stones path, a wooden garden bench sitting under a shaded tree, soft morning sunlight casting gentle long shadows across the grass, clear blue sky, peaceful and idyllic countryside atmosphere.",
+    "IMG": "SLSB_021.webp"
+  },
+  {
+    "IDX": "SLSB_022",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "제주 돌집",
+    "ENG": "Jeju Stone House",
+    "DESC": "an empty traditional Jeju island stone house with rough black basalt walls and dark wooden roof frame, a hand-carved weathered volcanic stone Dol Hareubang statue standing near the entrance gate, low volcanic stone wall (doldam) surrounding a gravel garden with wild orange tangerines on small trees, warm golden hour sunlight illuminating the porous texture of the basalt rocks, clear coastal breeze vibe, authentic Jeju heritage architecture. ",
+    "IMG": "SLSB_022.webp"
+  },
+  {
+    "IDX": "SLSB_023",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "일본 다다미 방",
+    "ENG": "tatami room",
+    "DESC": "photorealistic traditional Japanese tatami room background, shoji screens, tatami floor, wooden interior and alcove, warm calm lighting. ",
+    "IMG": "SLSB_023.webp"
+  },
+  {
+    "IDX": "SLSB_024",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "공원 벤치",
+    "ENG": "park bench",
+    "DESC": "park bench background, Simple bench in a neighborhood park, trees, path, grass, soft daylight, calm everyday atmosphere.",
+    "IMG": "SLSB_024.webp"
+  },
+  {
+    "IDX": "SLSB_025",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "야외 온천",
+    "ENG": "outdoor onsen",
+    "DESC": "Typical Japanese outdoor onsen background, Stone hot spring bath, steam, wooden ryokan details, mountains or forest scenery behind, calm natural atmosphere.",
+    "IMG": "SLSB_025.webp"
+  },
+  {
+    "IDX": "SLSB_026",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "아파트 입구",
+    "ENG": "apartment entrance",
+    "DESC": "Korean apartment entrance background, Lobby, mailboxes, glass doors, intercom panel, tiled floor, clean everyday residential atmosphere.",
+    "IMG": "SLSB_026.webp"
+  },
+  {
+    "IDX": "SLSB_027",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "엘리베이터 내부",
+    "ENG": "Elevator interior ",
+    "DESC": "Elevator interior background, Close view inside a modern elevator, metal walls, handrail, mirror panel, control buttons without readable text, clean confined atmosphere.",
+    "IMG": "SLSB_027.webp"
+  },
+  {
+    "IDX": "SLSB_028",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "리무진 뒷좌석",
+    "ENG": "limousine rear seat ",
+    "DESC": "Luxury limousine rear seat background, Spacious leather back seat, privacy divider, ambient lights, polished trim, champagne glasses without labels, elegant night ride atmosphere. ",
+    "IMG": "SLSB_028.webp"
+  },
+  {
+    "IDX": "SLSB_029",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "현대적인 회의실",
+    "ENG": "Modern meeting room",
+    "DESC": "Modern meeting room background, Large conference table, chairs, wall monitor, whiteboard, glass partitions, clean office lighting. ",
+    "IMG": "SLSB_029.webp"
+  },
+  {
+    "IDX": "SLSB_030",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "교실",
+    "ENG": "Classroom",
+    "DESC": "photorealistic empty classroom background, clean school interior, desks and blackboard, natural indoor lighting, practical everyday scene. ",
+    "IMG": "SLSB_030.webp"
+  },
+  {
+    "IDX": "SLSB_031",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "기차 안",
+    "ENG": "Train Interior",
+    "DESC": "photorealistic train interior background, commuter rail carriage, seats and windows, clean public transport scene, natural available light. ",
+    "IMG": "SLSB_031.webp"
+  },
+  {
+    "IDX": "SLSB_032",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "버스 안",
+    "ENG": "Bus Interior",
+    "DESC": "photorealistic bus interior background, rows of seats, aisle and windows, everyday public transport setting, realistic lighting. ",
+    "IMG": "SLSB_032.webp"
+  },
+  {
+    "IDX": "SLSB_033",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "도서관",
+    "ENG": "Library",
+    "DESC": "photorealistic library background, bookshelves and quiet reading space, warm indoor lighting, realistic calm atmosphere. ",
+    "IMG": "SLSB_033.webp"
+  },
+  {
+    "IDX": "SLSB_034",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "미술관",
+    "ENG": "art museum",
+    "DESC": "photorealistic art museum background, clean gallery hall, framed artworks and spacious interior, soft exhibition lighting. ",
+    "IMG": "SLSB_034.webp"
+  },
+  {
+    "IDX": "SLSB_035",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "갤러리 룸",
+    "ENG": "gallery room",
+    "DESC": "photorealistic gallery room background, minimalist exhibition space, white walls and polished floor, controlled indoor lighting. ",
+    "IMG": "SLSB_035.webp"
+  },
+  {
+    "IDX": "SLSB_036",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "도시 거리",
+    "ENG": "city street",
+    "DESC": "photorealistic city street background, everyday urban street, buildings and sidewalk, natural daylight, practical real-world scene. ",
+    "IMG": "SLSB_036.webp"
+  },
+  {
+    "IDX": "SLSB_037",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "쇼핑몰",
+    "ENG": "shopping mall",
+    "DESC": "photorealistic shopping mall background, clean indoor commercial space, storefronts and polished floor, bright practical lighting. ",
+    "IMG": "SLSB_037.webp"
+  },
+  {
+    "IDX": "SLSB_038",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "공항 터미널",
+    "ENG": "airport terminal",
+    "DESC": "photorealistic airport terminal background, clean travel concourse, glass and signage, bright indoor lighting. ",
+    "IMG": "SLSB_038.webp"
+  },
+  {
+    "IDX": "SLSB_039",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "옥상",
+    "ENG": "rooftop",
+    "DESC": "photorealistic rooftop background, open city rooftop space, skyline view and practical outdoor lighting, realistic urban setting. ",
+    "IMG": "SLSB_039.webp"
+  },
+  {
+    "IDX": "SLSB_040",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "유럽 ​​거리",
+    "ENG": "European street",
+    "DESC": "photorealistic European street background, classic building facades, sidewalk and calm travel atmosphere, natural daylight. ",
+    "IMG": "SLSB_040.webp"
+  },
+  {
+    "IDX": "SLSB_041",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "파리 거리",
+    "ENG": "Paris street",
+    "DESC": "photorealistic Paris street background, elegant urban architecture, sidewalk cafe feeling, natural daylight, realistic travel scene. ",
+    "IMG": "SLSB_041.webp"
+  },
+  {
+    "IDX": "SLSB_042",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "뉴욕 거리",
+    "ENG": "New York street",
+    "DESC": "photorealistic New York street background, dense urban blocks, storefronts and sidewalk, realistic city daylight. ",
+    "IMG": "SLSB_042.webp"
+  },
+  {
+    "IDX": "SLSB_043",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "거리 풍경 사진",
+    "ENG": "street snapshot",
+    "DESC": "photorealistic street snapshot background, casual outdoor urban location, natural available light, everyday documentary atmosphere. ",
+    "IMG": "SLSB_043.webp"
+  },
+  {
+    "IDX": "SLSB_044",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "그래피티 벽",
+    "ENG": "graffiti wall",
+    "DESC": "photorealistic graffiti wall background, colorful painted urban wall, street texture and practical daylight, realistic location. ",
+    "IMG": "SLSB_044.webp"
+  },
+  {
+    "IDX": "SLSB_045",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "뒷 골목",
+    "ENG": "back alley",
+    "DESC": "photorealistic back alley background, narrow urban passage, textured walls and pavement, natural practical lighting, realistic street scene. ",
+    "IMG": "SLSB_045.webp"
+  },
+  {
+    "IDX": "SLSB_046",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "지하도",
+    "ENG": "underpass",
+    "DESC": "photorealistic underpass background, concrete urban passage, overhead structure and street texture, realistic available light. ",
+    "IMG": "SLSB_046.webp"
+  },
+  {
+    "IDX": "SLSB_047",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "밤거리",
+    "ENG": "night street",
+    "DESC": "photorealistic night street background, urban street lights, reflective pavement and evening atmosphere, realistic low light scene. ",
+    "IMG": "SLSB_047.webp"
+  },
+  {
+    "IDX": "SLSB_048",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "산업 거리",
+    "ENG": "industrial street",
+    "DESC": "photorealistic industrial street background, warehouse exterior, loading doors and concrete walls, neutral daylight, realistic practical location. ",
+    "IMG": "SLSB_048.webp"
+  },
+  {
+    "IDX": "SLSB_049",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "편의점",
+    "ENG": "convenience store",
+    "DESC": "photorealistic convenience store background, bright retail aisles, shelves and refrigerated cases, clean indoor lighting. ",
+    "IMG": "SLSB_049.webp"
+  },
+  {
+    "IDX": "SLSB_050",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "술집",
+    "ENG": "bar",
+    "DESC": "photorealistic bar background, warm dim lounge interior, wooden counter, stools and bottle shelves, realistic moody indoor lighting. ",
+    "IMG": "SLSB_050.webp"
+  },
+  {
+    "IDX": "SLSB_051",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "학교 복도",
+    "ENG": "school hallway",
+    "DESC": "Japanese school hallway after school background, Classroom doors, lockers, windows with soft afternoon light, quiet empty corridor atmosphere",
+    "IMG": "SLSB_051.webp"
+  },
+  {
+    "IDX": "SLSB_052",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "실내체육관",
+    "ENG": "gymnasium",
+    "DESC": "photorealistic gymnasium background, indoor sports hall, polished wooden floor, court lines, basketball hoops and bright window light. ",
+    "IMG": "SLSB_052.webp"
+  },
+  {
+    "IDX": "SLSB_053",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "전철역",
+    "ENG": "subway station",
+    "DESC": "photorealistic subway station background, underground train platform, tiled walls, station signs and practical fluorescent lighting. ",
+    "IMG": "SLSB_053.webp"
+  },
+  {
+    "IDX": "SLSB_054",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "슈퍼마켓",
+    "ENG": "supermarket aisle",
+    "DESC": "supermarket aisle background, product shelves, bright practical lighting, everyday shopping atmosphere. ",
+    "IMG": "SLSB_054.webp"
+  },
+  {
+    "IDX": "SLSB_055",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "저수지",
+    "ENG": "riverbank",
+    "DESC": "riverbank background, walkway, railing, water, open sky, calm outdoor atmosphere. ",
+    "IMG": "SLSB_055.webp"
+  },
+  {
+    "IDX": "SLSB_056",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "부두(항구)",
+    "ENG": "harbor",
+    "DESC": "harbor background, boats, water, warehouses, seaside industrial atmosphere. ",
+    "IMG": "SLSB_056.webp"
+  },
+  {
+    "IDX": "SLSB_057",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "수목원",
+    "ENG": "greenhouse",
+    "DESC": "greenhouse background, glass roof, plants, soft daylight, calm botanical atmosphere. ",
+    "IMG": "SLSB_057.webp"
+  },
+  {
+    "IDX": "SLSB_058",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "수족관",
+    "ENG": "aquarium ",
+    "DESC": "aquarium background, large blue fish tank, soft underwater light, calm indoor atmosphere. ",
+    "IMG": "SLSB_058.webp"
+  },
+  {
+    "IDX": "SLSB_059",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "대형 선박 갑판",
+    "ENG": "large ship deck",
+    "DESC": "large ship deck background, ocean view, railings, open sky, cinematic travel atmosphere. ",
+    "IMG": "SLSB_059.webp"
+  },
+  {
+    "IDX": "SLSB_060",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "공장 생산 라인",
+    "ENG": "factory production line",
+    "DESC": "factory production line background, industrial machines, conveyor belt, practical work lighting. ",
+    "IMG": "SLSB_060.webp"
+  },
+  {
+    "IDX": "SLSB_061",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "버려진 건물",
+    "ENG": "abandoned building",
+    "DESC": "abandoned building background, cracked walls, broken windows, dusty floor, quiet ruined atmosphere. ",
+    "IMG": "SLSB_061.webp"
+  },
+  {
+    "IDX": "SLSB_062",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "망가진 내부",
+    "ENG": "ruined interior",
+    "DESC": "ruined interior background, weathered walls, debris, aged concrete, dramatic abandoned space. ",
+    "IMG": "SLSB_062.webp"
+  },
+  {
+    "IDX": "SLSB_063",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "오래된 창고",
+    "ENG": "old warehouse",
+    "DESC": "old warehouse background, large empty space, concrete floor, metal beams, dim industrial atmosphere. ",
+    "IMG": "SLSB_063.webp"
+  },
+  {
+    "IDX": "SLSB_064",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "환상의 성",
+    "ENG": "fantasy castle ",
+    "DESC": "fantasy castle background, stone towers, grand courtyard, atmospheric adventure setting.",
+    "IMG": "SLSB_064.webp"
+  },
+  {
+    "IDX": "SLSB_065",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "마법의 숲",
+    "ENG": "magical forest",
+    "DESC": "magical forest background, glowing plants, ancient trees, misty fantasy atmosphere.",
+    "IMG": "SLSB_065.webp"
+  },
+  {
+    "IDX": "SLSB_066",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "판타지 던전 홀",
+    "ENG": "fantasy dungeon hall",
+    "DESC": "fantasy dungeon hall background, stone walls, torch light, mysterious adventure setting.",
+    "IMG": "SLSB_066.webp"
+  },
+  {
+    "IDX": "SLSB_067",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "3D 판타지 게임",
+    "ENG": "3D fantasy game",
+    "DESC": "3D fantasy game field background, open grassland, distant mountains, adventure MMO atmosphere.",
+    "IMG": "SLSB_067.webp"
+  },
+  {
+    "IDX": "SLSB_068",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "록 콘서트 무대",
+    "ENG": "rock concert stage",
+    "DESC": "rock concert stage background, amplifiers, spotlights, stage truss, dramatic live music atmosphere. ",
+    "IMG": "SLSB_068.webp"
+  },
+  {
+    "IDX": "SLSB_069",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "아이돌 퍼포먼스 무대",
+    "ENG": "idol performance stage",
+    "DESC": "idol performance stage background, colorful lights, LED screen, polished stage floor, bright concert atmosphere. ",
+    "IMG": "SLSB_069.webp"
+  },
+  {
+    "IDX": "SLSB_070",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "옥상 무대",
+    "ENG": "rooftop stage",
+    "DESC": "rooftop stage background, small outdoor platform, city skyline, casual local event atmosphere. ",
+    "IMG": "SLSB_070.webp"
+  },
+  {
+    "IDX": "SLSB_071",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "맥주 정원",
+    "ENG": "beer garden",
+    "DESC": "beer garden background, outdoor tables, warm lanterns, relaxed evening terrace atmosphere. ",
+    "IMG": "SLSB_071.webp"
+  },
+  {
+    "IDX": "SLSB_072",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "작은 라이브 하우스",
+    "ENG": "small live house",
+    "DESC": "small live house stage background, dark walls, microphone stand, stage lights, intimate music venue atmosphere. ",
+    "IMG": "SLSB_072.webp"
+  },
+  {
+    "IDX": "SLSB_073",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "극장 무대",
+    "ENG": "theater stage",
+    "DESC": "theater stage background, curtains, warm stage lights, classic performance space. ",
+    "IMG": "SLSB_073.webp"
+  },
+  {
+    "IDX": "SLSB_074",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "댄스 스튜디오",
+    "ENG": "dance studio",
+    "DESC": "dance studio background, mirror wall, wooden floor, practice room lighting. ",
+    "IMG": "SLSB_074.webp"
+  },
+  {
+    "IDX": "SLSB_075",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "플레인 스튜디오",
+    "ENG": "plain studio",
+    "DESC": "plain studio background, neutral wall, simple clean space, uncluttered composition. ",
+    "IMG": "SLSB_075.webp"
+  },
+  {
+    "IDX": "SLSB_076",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "사진 스튜디오",
+    "ENG": "Photo Studio",
+    "DESC": "Professional photography studio interior, white seamless backdrop, strobes, softboxes, light stands, reflector boards, clean open shooting space, background setting.",
+    "IMG": "SLSB_076.webp"
+  },
+  {
+    "IDX": "SLSB_077",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "창가 세로형",
+    "ENG": "Window Portrait",
+    "DESC": "Window-side portrait setting, large window with soft natural daylight, sheer curtains, simple chair or small table near the window, calm indoor portrait atmosphere, clean realistic room.",
+    "IMG": "SLSB_077.webp"
+  },
+  {
+    "IDX": "SLSB_078",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "편의점 카운터",
+    "ENG": "convenience store counter",
+    "DESC": "convenience store checkout counter, bright fluorescent lighting, cashier counter, register area, product shelves behind the counter, everyday retail interior, background setting.",
+    "IMG": "SLSB_078.webp"
+  },
+  {
+    "IDX": "SLSB_079",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "소녀의 침실",
+    "ENG": "girl bedroom",
+    "DESC": "Cute teenage girl bedroom, pastel bedding, plush toys, small study desk, cute stationery, mirror, soft curtains, warm cozy lighting, background setting.",
+    "IMG": "SLSB_079.webp"
+  },
+  {
+    "IDX": "SLSB_080",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "남자아이 방",
+    "ENG": "boy bedroom",
+    "DESC": "Teenage boy bedroom, simple blue-toned decor, study desk, manga books, plastic model kits, sports poster, casual bedding, practical room atmosphere, background setting.",
+    "IMG": "SLSB_080.webp"
+  },
+  {
+    "IDX": "SLSB_081",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "가족 거실",
+    "ENG": "family living room",
+    "DESC": "Ordinary family living room, sofa, television, low table, shelves, warm ceiling light, comfortable everyday domestic atmosphere, background setting.",
+    "IMG": "SLSB_081.webp"
+  },
+  {
+    "IDX": "SLSB_082",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "노래방",
+    "ENG": " karaoke room",
+    "DESC": "Korean karaoke room background, Private room with sofas, low table, wall monitor, microphones, song remote, colorful realistic lighting.",
+    "IMG": "SLSB_082.webp"
+  },
+  {
+    "IDX": "SLSB_083",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "철도 건널목",
+    "ENG": "railroad crossing",
+    "DESC": "Small railroad crossing background, Crossing gate, tracks, quiet residential street, houses and utility poles.",
+    "IMG": "SLSB_083.webp"
+  },
+  {
+    "IDX": "SLSB_084",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "편의점 정면",
+    "ENG": "convenience store front",
+    "DESC": "convenience store front entrance background at night, Camera very close to the storefront, automatic glass doors, bright interior, vending machines and small entrance area.",
+    "IMG": "SLSB_084.webp"
+  },
+  {
+    "IDX": "SLSB_085",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "버스 정류장",
+    "ENG": "bus stop",
+    "DESC": "bus stop background, Roadside shelter, bench, timetable board, local street or countryside road, calm waiting atmosphere.",
+    "IMG": "SLSB_085.webp"
+  },
+  {
+    "IDX": "SLSB_086",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "강변 제방",
+    "ENG": "riverside embankment",
+    "DESC": "riverside embankment background, Wide river, grassy levee, walking path, bridge, open sky, quiet everyday atmosphere",
+    "IMG": "SLSB_086.webp"
+  },
+  {
+    "IDX": "SLSB_087",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "밤 골목",
+    "ENG": "night alley",
+    "DESC": "night alley background, Narrow street, small restaurant lights, vending machine glow, wet pavement, quiet dramatic mood.",
+    "IMG": "SLSB_087.webp"
+  },
+  {
+    "IDX": "SLSB_088",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "병원 환자실",
+    "ENG": "hospital patient room",
+    "DESC": "hospital patient room background, Single bed, privacy curtain, bedside table, window daylight, calm medical room.",
+    "IMG": "SLSB_088.webp"
+  },
+  {
+    "IDX": "SLSB_089",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "코인 세탁소",
+    "ENG": "coin laundry",
+    "DESC": "coin laundry background, Washing machines, dryers, folding table, bench, clean fluorescent lighting.",
+    "IMG": "SLSB_089.webp"
+  },
+  {
+    "IDX": "SLSB_090",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "약국 내부",
+    "ENG": "drugstore interior",
+    "DESC": "Korean drugstore interior background, Aisles of medicine, cosmetics and daily goods, bright fluorescent lighting, clean shelves, everyday shop atmosphere.",
+    "IMG": "SLSB_090.webp"
+  },
+  {
+    "IDX": "SLSB_091",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "고급 호텔 앞",
+    "ENG": "Luxury hotel front",
+    "DESC": "Luxury hotel front desk background, Close view of elegant reception counter, marble or wood finishes, warm lobby lighting, flowers, polished high-end atmosphere.",
+    "IMG": "SLSB_091.webp"
+  },
+  {
+    "IDX": "SLSB_092",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "저렴한 미국식 모텔 정면",
+    "ENG": "Cheap American motel front",
+    "DESC": "Cheap American motel front desk background, Worn reception counter, old key rack, tired fluorescent light, dated decor, worn service counter details.",
+    "IMG": "SLSB_092.webp"
+  },
+  {
+    "IDX": "SLSB_093",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "공항 로비",
+    "ENG": "Airport lobby",
+    "DESC": "Airport lobby background, Check-in counters, waiting seats, glass walls, luggage carts, bright modern terminal lighting, travel atmosphere.",
+    "IMG": "SLSB_093.webp"
+  },
+  {
+    "IDX": "SLSB_094",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "벚꽃길",
+    "ENG": "cherry blossom avenue",
+    "DESC": "Korean cherry blossom avenue background, Rows of sakura trees in bloom, path or small street, soft spring daylight, petals, calm seasonal atmosphere",
+    "IMG": "SLSB_094.webp"
+  },
+  {
+    "IDX": "SLSB_095",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "캠프장",
+    "ENG": "campsite",
+    "DESC": "Korean campsite background, Tent, simple camp chairs, fire pit, forest or lakeside scenery, soft evening light, relaxed outdoor atmosphere.",
+    "IMG": "SLSB_095.webp"
+  },
+  {
+    "IDX": "SLSB_096",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "전망대",
+    "ENG": "observation deck",
+    "DESC": "Korean observation deck background, Railing, coin binoculars, wide city or mountain view, open sky, calm sightseeing atmosphere.",
+    "IMG": "SLSB_096.webp"
+  },
+  {
+    "IDX": "SLSB_097",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "분장실",
+    "ENG": "Live house dressing room",
+    "DESC": "Live house dressing room vanity background, Makeup table with many round bulbs around mirrors, simple chair, small backstage room, worn walls, cables and bags.",
+    "IMG": "SLSB_097.webp"
+  },
+  {
+    "IDX": "SLSB_098",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "1970년대 우주선 조종실",
+    "ENG": "spaceship bridge",
+    "DESC": "1970s science fiction spaceship bridge background, Analog control panels, chunky buttons, round colored lamps, retro monitors, central captain chair, classic movie set feeling.",
+    "IMG": "SLSB_098.webp"
+  },
+  {
+    "IDX": "SLSB_099",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "서부시대 술집",
+    "ENG": "Western saloon set ",
+    "DESC": "Western saloon set background, Large wooden bar counter, round tables, bottles, swinging saloon doors visible, dusty old western town atmosphere.",
+    "IMG": "SLSB_099.webp"
+  },
+  {
+    "IDX": "SLSB_100",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "서부시대 술집 여닫이 문",
+    "ENG": "Western saloon swinging doors",
+    "DESC": "Western saloon swinging doors background, Classic half-height wooden swing doors very large and close to camera, dusty street outside, saloon interior edges visible.",
+    "IMG": "SLSB_100.webp"
+  },
+  {
+    "IDX": "SLSB_101",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "해적선 갑판",
+    "ENG": "Pirate ship deck",
+    "DESC": "Pirate ship deck background, Wooden deck, mast, ropes, barrels, cannon, ocean and sky behind, adventure movie set atmosphere.",
+    "IMG": "SLSB_101.webp"
+  },
+  {
+    "IDX": "SLSB_102",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "뉴스 스튜디오",
+    "ENG": "news studio",
+    "DESC": "Television news studio background, Anchor desk, studio lights, camera area, large abstract monitor wall with, polished broadcast set.",
+    "IMG": "SLSB_102.webp"
+  },
+  {
+    "IDX": "SLSB_103",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "콘서트홀 그랜드 피아노 좌석",
+    "ENG": "Concert hall grand piano seat ",
+    "DESC": "Concert hall grand piano seat background, Close view of a grand piano and piano bench on stage, polished floor, warm stage lights, empty audience seats behind.",
+    "IMG": "SLSB_103.webp"
+  },
+  {
+    "IDX": "SLSB_104",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "햄버거 패스트푸드점",
+    "ENG": "hamburger fast food restaurant",
+    "DESC": "Generic hamburger fast food restaurant interior background, Front counter, order registers, menu boards without readable text, booths and tray area, bright clean casual atmosphere. ",
+    "IMG": "SLSB_104.webp"
+  },
+  {
+    "IDX": "SLSB_105",
+    "CAT": "Scene",
+    "SUB": "Background",
+    "KOR": "순백의 공간",
+    "ENG": "Pure White space",
+    "DESC": "inside a pure white infinity studio, bright frontal key light illuminating the face and body directly, well-lit front, high-key commercial beauty lighting,15-degree accent light to define muscle contours and facial expressions, luminous skin, simple clean space, uncluttered composition, clear details, 8k resolution.",
+    "IMG": "SLSB_105.webp"
+  }
+]

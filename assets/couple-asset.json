@@ -1,0 +1,29 @@
+[
+  {
+    "IDX": "SBap_0002",
+    "SEX": 3,
+    "CAT": "Look",
+    "KOR": "마주 보기",
+    "ENG": "Mutual Eye Contact",
+    "Desc": "locked in intense mutual eye contact, gazing directly into each other's eyes, face-to-face sightline.",
+    "IMG": "SBap_0002.webp"
+  },
+  {
+    "IDX": "SBap_0003",
+    "SEX": 1,
+    "CAT": "Look",
+    "KOR": "여자 얼굴 보기",
+    "ENG": "Man Looking at Woman's Face",
+    "Desc": "the man gazing intently at the woman's face, his head aligned directly toward her eyes, clear sightline focused on her facial features.",
+    "IMG": "SBap_0003.webp"
+  },
+  {
+    "IDX": "SBap_0005",
+    "SEX": 2,
+    "CAT": "Look",
+    "KOR": "남자 얼굴 보기",
+    "ENG": "Woman Looking at Man's Face",
+    "Desc": "the woman looking up directly into the man's face, her head tilted upward, eyes locked onto his facial features.",
+    "IMG": "SBap_0005.webp"
+  }
+]

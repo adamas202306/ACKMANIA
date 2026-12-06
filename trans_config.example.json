@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "deepl": {
+    "api_key": "NULL"
+  },
+  "ollama": {
+    "base_url": "http://localhost:11434/v1",
+    "api": "/v1/chat/completions",
+    "models_api": "/v1/models",
+    "api_key": "none",
+    "model": ""
+  },
+  "llama.cpp": {
+    "base_url": "http://127.0.0.1:9931",
+    "api": "/v1/chat/completions",
+    "models_api": "/v1/models",
+    "api_key": "none",
+    "model": ""
+  },
+  "localhost": {
+    "timeout_seconds": 600,
+    "max_tokens": 4096,
+    "health_timeout_seconds": 3,
+    "health_cache_seconds": 60
+  },
+  "language_detection": {
+    "confidence_threshold": 0.75,
+    "margin": 0.2,
+    "mixed_script_fraction": 0.25,
+    "unknown_policy": "preserve"
+  },
+  "system prompt": [
+    {
+      "idx": 1,
+      "title": "default",
+      "system_prompt": "I need to translate the sentences I provide into the target language."
+    },
+    {
+      "idx": 2,
+      "title": "make IMG Prompt",
+      "system_prompt": "NULL"
+    }
+  ]
+}

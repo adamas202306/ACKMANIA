@@ -1,0 +1,1064 @@
+[
+  {
+    "IDX": "SAbo_0001",
+    "SEX": 2,
+    "CAT": "body",
+    "KOR": "슬렌더",
+    "ENG": "Slender",
+    "Desc": "A woman with a slender and lean physique, delicate bone structure, subtle visible collarbones, narrow elegant waist, slender limbs, and graceful posture.",
+    "IMG": "SAbo_0001.webp"
+  },
+  {
+    "IDX": "SAbo_0002",
+    "SEX": 2,
+    "CAT": "body",
+    "KOR": "글래머",
+    "ENG": "Glaourous",
+    "Desc": "A woman with a voluptuous and glamorous physique, sharp hourglass silhouette, ample voluminous bust, full rounded hips, narrow waist, and pronounced curvy body proportions.",
+    "IMG": "SAbo_0002.webp"
+  },
+  {
+    "IDX": "SAbo_0003",
+    "SEX": 2,
+    "CAT": "body",
+    "KOR": "근육질",
+    "ENG": "Athletic",
+    "Desc": "A woman with a strongly athletic and well-toned physique, clearly defined abs, sculpted shoulders, muscular thighs, lean fit body, and a confident firm posture.",
+    "IMG": "SAbo_0003.webp"
+  },
+  {
+    "IDX": "SAbo_0004",
+    "SEX": 2,
+    "CAT": "body",
+    "KOR": "모델",
+    "ENG": "Model",
+    "Desc": "A woman with striking hourglass proportions, extremely long slender legs, a high-waisted narrow waistline, wide rounded hips, a full voluminous bust, and a tall model-like stature.",
+    "IMG": "SAbo_0004.webp"
+  },
+  {
+    "IDX": "SAbo_0005",
+    "SEX": 2,
+    "CAT": "body",
+    "KOR": "통통",
+    "ENG": "Curvy",
+    "Desc": "A woman with a soft curvy figure, full plush physique, smooth rounded body contours, subtle soft curves, gentle posture, and a warm cozy aesthetic.",
+    "IMG": "SAbo_0005.webp"
+  },
+  {
+    "IDX": "SAha_0001",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "픽시 컷",
+    "ENG": "Pixie Cut",
+    "Desc": "with a textured pixie cut, short layered hair with soft strand separation, side-swept fringe, tapered nape, neat hair contours.",
+    "IMG": "Pixie Cut.webp"
+  },
+  {
+    "IDX": "SAha_0002",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "보브 컷",
+    "ENG": "Bob Cut",
+    "Desc": "with a sleek chin-length bob cut, blunt straight hair edges, pin-straight glass hair texture, elegant hair framing the face.",
+    "IMG": "Bob Cut.webp"
+  },
+  {
+    "IDX": "SAha_0003",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "중단발 레이어드 컷",
+    "ENG": "Medium Layered Cut",
+    "Desc": "with shoulder-length medium layered hair, soft feathered ends, airy hair texture, graceful framing around the shoulders.",
+    "IMG": "Medium Layered Cut.webp"
+  },
+  {
+    "IDX": "SAha_0004",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "미디엄 굵은 롤 웨이브",
+    "ENG": "Medium Voluminous Waves",
+    "Desc": "with medium-length voluminous wavy hair, soft tumbling waves framing the face, lush flowing waves, natural bounce and shine.",
+    "IMG": "Medium Voluminous Waves.webp"
+  },
+  {
+    "IDX": "SAha_0005",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "긴 생머리",
+    "ENG": "Long Straight Hair",
+    "Desc": "with long sleek straight hair, smooth silky hair texture, pin-straight strands falling naturally over shoulders, polished high-shine finish.",
+    "IMG": "Long Straight Hair.webp"
+  },
+  {
+    "IDX": "SAha_0006",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "히피 펌",
+    "ENG": "Curly",
+    "Desc": "with long cascading loose waves, voluminous full-bodied hair, soft silky texture, effortless natural bounce and flow.",
+    "IMG": "Curly.webp"
+  },
+  {
+    "IDX": "SAha_0007",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "포니테일",
+    "ENG": "Ponytail",
+    "Desc": "with a sleek high ponytail, delicate wispy strands framing the face, slicked-back smooth top, clean hair contour.",
+    "IMG": "Ponytail.webp"
+  },
+  {
+    "IDX": "SAha_0008",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "똥머리",
+    "ENG": "Messy Bun",
+    "Desc": "with a stylish messy bun, casual loose hair tendrils framing her face, airy bun texture, soft volume at the crown, effortless relaxed hair style.",
+    "IMG": "Messy Bun.webp"
+  },
+  {
+    "IDX": "SAha_0009",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "하프 업",
+    "ENG": "Half-Updo",
+    "Desc": "with a soft half-up half-down hairstyle, gentle crown volume, cascading lower hair, loosely gathered back, effortless romantic wave flow.",
+    "IMG": "Half-Updo.webp"
+  },
+  {
+    "IDX": "SAha_0010",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "? 헤어",
+    "ENG": "Wet-Look Hair",
+    "Desc": "with a sultry wet-look hair style, slicked back damp hair strands softly framing her face and neck, glistening water-shine, polished slicked-back texture.",
+    "IMG": "Wet-Look Hair.webp"
+  },
+  {
+    "IDX": "SAha_0011",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "사이드 스윕",
+    "ENG": "Side-Swept Waves",
+    "Desc": "with glamorous side-swept voluminous waves, hair draped elegantly over one shoulder, clear neck and collarbone exposure on the opposite side, sultry flowing S-curves, radiant healthy shine.",
+    "IMG": "Side-Swept Waves.webp"
+  },
+  {
+    "IDX": "SAha_0012",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "베드헤드",
+    "ENG": "Messy Bedhead Waves",
+    "Desc": "with messy seductive bedhead waves, tousled textured hair with loose wispy strands touching her cheeks, airy piecey volume, effortless untamed look.",
+    "IMG": "Messy Bedhead Waves.webp"
+  },
+  {
+    "IDX": "SAha_0013",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "롱 샤기",
+    "ENG": "Shaggy Cut with Curtain Bangs",
+    "Desc": "with a sultry shaggy cut, long layered hair with delicate curtain bangs softly shading her eyes, airy feathered ends resting on collarbone, piecey layered movement.",
+    "IMG": "Shaggy Cut with Curtain Bangs.webp"
+  },
+  {
+    "IDX": "SAha_0014",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "볼륨 컬",
+    "ENG": "Wild Voluminous Curls",
+    "Desc": "with wild voluminous curls, full-bodied dramatic hair volume cascading around face, intense dynamic texture, defined springy coils, natural light and shadow play.",
+    "IMG": "Wild Voluminous Curls.webp"
+  },
+  {
+    "IDX": "SAha_0015",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "양갈래 머리",
+    "ENG": "Twin Tails",
+    "Desc": "with neatly parted hair tied into playful twin pigtails and soft wispy hair strands gently framing her face.",
+    "IMG": "Twin Tails.webp"
+  },
+  {
+    "IDX": "SAha_0016",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "댕기 머리",
+    "ENG": "Traditional Braided Hair",
+    "Desc": "with an elegant traditional single long braid featuring a neatly woven structure resting gracefully over one shoulder and a refined hair contour.",
+    "IMG": "Traditional Braided Hair.webp"
+  },
+  {
+    "IDX": "SAha_0017",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "엘레강스 로우번",
+    "ENG": "Sultry Elegant Low Bun",
+    "Desc": "with a sophisticated loose low bun at the nape of her neck, graceful soft wisps of hair tenderly framing her cheeks and neck, creating a refined timeless silhouette.",
+    "IMG": "Sultry Elegant Low Bun.webp"
+  },
+  {
+    "IDX": "SAha_0018",
+    "SEX": 2,
+    "CAT": "hair",
+    "KOR": "쪽 진 머리",
+    "ENG": "Traditional Korean Chignon",
+    "Desc": "with her hair smoothly parted and tied into a traditional Korean low bun at the nape, a few delicate wispy strands softly brushing her neck, subtly highlighting her bare shoulders and jawline with mature feminine elegance.",
+    "IMG": "Traditional Korean Chignon.webp"
+  },
+  {
+    "IDX": "SAWo_044",
+    "SEX": 2,
+    "CAT": "Long-Dress",
+    "KOR": "하이 슬릿 새틴 롱 드레스",
+    "ENG": "High-slit satin long dress",
+    "Desc": "an alluring woman outdoors wearing a form-fitting satin long dress with a high leg slit and deep plunging neckline, accentuating hourglass curves.",
+    "IMG": "SAWo_044.webp"
+  },
+  {
+    "IDX": "SAWo_057",
+    "SEX": 2,
+    "CAT": "Mini-Skirt",
+    "KOR": "바디콘 니트 미니 스커트 & 오프숄더",
+    "ENG": "Bodycon knit mini skirt & off-shoulder",
+    "Desc": "an attractive woman outdoors in a tight knit mini skirt and off-shoulder cropped top, hugging hourglass figure.",
+    "IMG": "SAWo_057.webp"
+  },
+  {
+    "IDX": "SAWo_068",
+    "SEX": 2,
+    "CAT": "Hot Pants",
+    "KOR": "하이컷 바이커 스타일 핫팬츠 & 크롭 후드",
+    "ENG": "High-cut biker style hot pants & cropped hoodie",
+    "Desc": "a seductive woman outdoors wearing tight high-cut hot pants and a short cropped top, emphasizing glute, hip, and leg proportions.",
+    "IMG": "SAWo_068.webp"
+  },
+  {
+    "IDX": "SAWo_078",
+    "SEX": 2,
+    "CAT": "Skirt",
+    "KOR": "버튼 프론트 데님 스커트 & 립드 톱",
+    "ENG": "Button-front denim skirt & ribbed top",
+    "Desc": "an alluring woman outdoors in a front-button fitted skirt with lower slit and tight ribbed top, highlighting waist and hips.",
+    "IMG": "SAWo_078.webp"
+  },
+  {
+    "IDX": "SAWo_086",
+    "SEX": 2,
+    "CAT": "Blouse",
+    "KOR": "타이 넥 실크 블라우스 & 슬림 진",
+    "ENG": "Tie-neck silk blouse & slim jeans",
+    "Desc": "an attractive woman outdoors wearing a soft silk blouse with open collar and tight skinny jeans, balanced hourglass proportions.",
+    "IMG": "SAWo_086.webp"
+  },
+  {
+    "IDX": "SAWo_103",
+    "SEX": 2,
+    "CAT": "Jeans",
+    "KOR": "슬릿 헴 스키니 진 & 피티드 캐미솔",
+    "ENG": "Slit Hem Skinny Jeans & Fitted Camisole",
+    "Desc": "a seductive woman outdoors wearing ankle-slit tight skinny jeans and a fitted silk camisole, elongated leg and body silhouette.",
+    "IMG": "SAWo_103.webp"
+  },
+  {
+    "IDX": "SAWo_164",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "한복 - 양반 여성",
+    "ENG": "Hanbok - Yangban Women",
+    "Desc": "an elegant woman wearing a traditional Korean Hanbok, refined silk (jeogori - outer jacket) over a (sok-jeogori - inner jacket), full silhouette skirt.",
+    "IMG": "SAWo_164.webp"
+  },
+  {
+    "IDX": "SAWo_165",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "한복 - 서민 여성",
+    "ENG": "Hanbok - Commoner Women",
+    "Desc": "a woman in a commoner's traditional Hanbok, simple cotton (mumyeong jeogori - cotton jacket) and plain skirt, practical everyday wear.",
+    "IMG": "SAWo_165.webp"
+  },
+  {
+    "IDX": "SAWo_166",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "아오자이",
+    "ENG": "Ao Dai",
+    "Desc": "a graceful Vietnamese woman wearing a traditional silk Ao Dai, form-fitting long tunic with high side slits over matching trousers, elegant and modest fit.",
+    "IMG": "SAWo_166.webp"
+  },
+  {
+    "IDX": "SAWo_167",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "기모노 - 오이란",
+    "ENG": "Kimono - Oiran",
+    "Desc": "a woman in a traditional Japanese Kimono typical of an Oiran in a pleasure quarter, elaborate layered silk kimono with heavy embroidery and vibrant patterns, wide ornate obi tied in front.",
+    "IMG": "SAWo_167.webp"
+  },
+  {
+    "IDX": "SAWo_168",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "기모노 - 서민 여",
+    "ENG": "Kimono - Commoner Woman",
+    "Desc": "a woman wearing a common traditional Japanese Kimono, casual patterned silk or cotton kimono (komon) with a standard tied obi, everyday traditional wear.",
+    "IMG": "SAWo_168.webp"
+  },
+  {
+    "IDX": "SAWo_169",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "치파오",
+    "ENG": "Qipao",
+    "Desc": "an elegant Chinese woman wearing a traditional Qi Pao (Cheongsam), form-fitting silk dress with high collar and side slits, classic floral pattern.",
+    "IMG": "SAWo_169.webp"
+  },
+  {
+    "IDX": "SAWo_170",
+    "SEX": 2,
+    "CAT": "Traditional",
+    "KOR": "사리",
+    "ENG": "noodles",
+    "Desc": "a beautiful Indian woman wearing a traditional Sari, draped silk fabric with embroidered border over a choli top and petticoat, elegant cultural style.",
+    "IMG": "SAWo_170.webp"
+  },
+  {
+    "IDX": "SAWo_171",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "경찰 복장",
+    "ENG": "police uniform",
+    "Desc": "a professional police officer in a standard dark blue service uniform, structured shirt and trousers, utility belt, police cap, official appearance.",
+    "IMG": "SAWo_171.webp"
+  },
+  {
+    "IDX": "SAWo_172",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "소방수 복장",
+    "ENG": "firefighter uniform",
+    "Desc": "a brave firefighter in a standard heavy-duty turnout gear (bunker gear), reflective stripes, fire helmet, professional duty attire.",
+    "IMG": "SAWo_172.webp"
+  },
+  {
+    "IDX": "SAWo_173",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "스튜어디스 복장",
+    "ENG": "stewardess uniform",
+    "Desc": "a professional airline flight attendant in a smart standard uniform, tailored suit jacket and skirt.",
+    "IMG": "SAWo_173.webp"
+  },
+  {
+    "IDX": "SAWo_174",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "안내데스크 도우미",
+    "ENG": "Information desk assistant",
+    "Desc": "a polite receptionist in a neat, modern uniform, tailored blazer and blouse with a branded scarf or name tag, professional service attire.",
+    "IMG": "SAWo_174.webp"
+  },
+  {
+    "IDX": "SAWo_175",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "의사",
+    "ENG": "doctor",
+    "Desc": "a professional doctor in a clean white lab coat over medical scrubs, stethoscope around neck, doctor's ID badge, professional hospital attire.",
+    "IMG": "SAWo_175.webp"
+  },
+  {
+    "IDX": "SAWo_176",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "간호사",
+    "ENG": "nurse",
+    "Desc": "a dedicated nurse in standard modern medical scrubs, practical healthcare uniform, nursing ID badge, professional hospital attire.",
+    "IMG": "SAWo_176.webp"
+  },
+  {
+    "IDX": "SAWo_177",
+    "SEX": 2,
+    "CAT": "Uniforms",
+    "KOR": "죄수",
+    "ENG": "convict",
+    "Desc": "an inmate in a standard issued prisoner uniform, plain grey or orange jumpsuit, institutional clothing.",
+    "IMG": "SAWo_177.webp"
+  },
+  {
+    "IDX": "SAWo_178",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "자전거 동호회 복장",
+    "ENG": "Cycling Wear",
+    "Desc": "wearing a tight form-fitting cycling jersey and padded cycling shorts, sleek aerodynamic fabric hugging hourglass curves, high-tech athletic look.",
+    "IMG": "SAWo_178.webp"
+  },
+  {
+    "IDX": "SAWo_179",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "원피스 수영복",
+    "ENG": "One-Piece Swimsuit",
+    "Desc": "wearing a high-cut one-piece swimsuit with a deep plunging V-neckline, emphasizing long legs and defined bust-to-waist ratio, sleek wet-look lycra fabric.",
+    "IMG": "SAWo_179.webp"
+  },
+  {
+    "IDX": "SAWo_180",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "투피스 수영복",
+    "ENG": "Two-Piece / Bikini Swimsuit",
+    "Desc": "wearing a stylish two-piece bikini swimsuit, halterneck top and low-rise string bottoms, accentuating wide hips and narrow waist.",
+    "IMG": "SAWo_180.webp"
+  },
+  {
+    "IDX": "SAWo_181",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "조깅 / 러닝 복장",
+    "ENG": "Jogging / Running Wear",
+    "Desc": "outdoors wearing a tight racerback sports bra and high-waisted running shorts, highlighting athletic abdominal definition and long legs.",
+    "IMG": "SAWo_181.webp"
+  },
+  {
+    "IDX": "SAWo_182",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "등산 복장",
+    "ENG": "Hiking Wear",
+    "Desc": "outdoors wearing fitted outdoor hiking gear, sleek stretch trekking pants cinched at the waist and a form-fitting breathable top, sporty hourglass silhouette.",
+    "IMG": "SAWo_182.webp"
+  },
+  {
+    "IDX": "SAWo_183",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "스키 복장",
+    "ENG": "Ski Wear",
+    "Desc": "wearing a tailored skin-tight ski suit zipped up, accentuating waist and body proportions, chic winter sportswear aesthetic.",
+    "IMG": "SAWo_183.webp"
+  },
+  {
+    "IDX": "SAWo_184",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "피겨 스케이트 복장",
+    "ENG": "Figure Skating Dress",
+    "Desc": "wearing a glamorous figure skating dress with a short flared skirt, sheer mesh sleeve accents, dynamic athletic silhouette.",
+    "IMG": "SAWo_184.webp"
+  },
+  {
+    "IDX": "SAWo_185",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "권투 복장",
+    "ENG": "Boxing Outfit",
+    "Desc": "wearing a tight cropped boxing tank top and silky satin boxing shorts with a wide waistband, wrapped wrists, bold powerful posture.",
+    "IMG": "SAWo_185.webp"
+  },
+  {
+    "IDX": "SAWo_186",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "레슬링 복장",
+    "ENG": "Wrestling Singlet",
+    "Desc": "wearing a skin-tight athletic wrestling singlet, stretch fabric accentuating body contours, hips, and bust, intense sporty look.",
+    "IMG": "SAWo_186.webp"
+  },
+  {
+    "IDX": "SAWo_187",
+    "SEX": 2,
+    "CAT": "Athletic Wear",
+    "KOR": "발레 복장",
+    "ENG": "Ballet Attire",
+    "Desc": "wearing a tight ballet leotard and soft tulle tutu skirt, sheer tights, highlighting long legs and poised posture, delicate artistic athletic style.",
+    "IMG": "SAWo_187.webp"
+  },
+  {
+    "IDX": "SAem_0006",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "너무 놀란 상태",
+    "ENG": "I was so shocked",
+    "Desc": "She caught off-guard by a sudden shock of agonizing pleasure, wide startled eyes trembling in instinctual fear, deeply furrowed brows contorted in pain and ecstasy, teeth subtly clenching behind parted lips, goosebumps on neck, zero shine.",
+    "IMG": "SAem_0006.webp"
+  },
+  {
+    "IDX": "SAem_0015",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "당황스러움",
+    "ENG": "Embarrassment",
+    "Desc": "She experiencing a deeply unwanted climax, expression of profound confusion and aversion, eyes wide open trembling in betrayal by their own body, gaze turned slightly away in disgust, parted lips frozen in a silent gasp of shock, flushed cheeks.",
+    "IMG": "SAem_0015.webp"
+  },
+  {
+    "IDX": "SAem_0030",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "환한 웃음",
+    "ENG": "smiling brightly",
+    "Desc": "She is smiling brightly with radiant, happy eyes.",
+    "IMG": "SAem_0030.webp"
+  },
+  {
+    "IDX": "SAem_0031",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "환한 웃음",
+    "ENG": "smiling brightly",
+    "Desc": "He is smiling brightly with radiant, happy eyes.",
+    "IMG": "SAem_0031.webp"
+  },
+  {
+    "IDX": "SAem_0032",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "미소",
+    "ENG": "smile",
+    "Desc": "She with a subtle, serene closed-lip smile.",
+    "IMG": "SAem_0032.webp"
+  },
+  {
+    "IDX": "SAem_0033",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "미소",
+    "ENG": "smile",
+    "Desc": "He with a subtle, serene closed-lip smile.",
+    "IMG": "SAem_0033.webp"
+  },
+  {
+    "IDX": "SAem_0034",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "깔깔 웃음",
+    "ENG": "laughing heartily",
+    "Desc": "She is laughing heartily with an open-mouthed joyful expression and crinkled eyes.",
+    "IMG": "SAem_0034.webp"
+  },
+  {
+    "IDX": "SAem_0035",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "깔깔 웃음",
+    "ENG": "laughing heartily",
+    "Desc": "He is laughing heartily with an open-mouthed joyful expression and crinkled eyes.",
+    "IMG": "SAem_0035.webp"
+  },
+  {
+    "IDX": "SAem_0036",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "킥킥 웃음",
+    "ENG": "quiet giggle",
+    "Desc": "She is suppressing a quiet giggle with lips pressed together in an amused smile.",
+    "IMG": "SAem_0036.webp"
+  },
+  {
+    "IDX": "SAem_0037",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "킥킥 웃음",
+    "ENG": "quiet giggle",
+    "Desc": "He is suppressing a quiet giggle with lips pressed together in an amused smile.",
+    "IMG": "SAem_0037.webp"
+  },
+  {
+    "IDX": "SAem_0038",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "개구진 표정",
+    "ENG": "Mischievous",
+    "Desc": "She with a playful, mischievous smirk and sparkling eyes.",
+    "IMG": "SAem_0038.webp"
+  },
+  {
+    "IDX": "SAem_0039",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "개구진 표정",
+    "ENG": "Mischievous",
+    "Desc": "He with a playful, mischievous smirk and sparkling eyes.",
+    "IMG": "SAem_0039.webp"
+  },
+  {
+    "IDX": "SAem_0040",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "우울한 표정",
+    "ENG": "sad expression",
+    "Desc": "She with a gloomy, melancholic expression and downcast eyes.",
+    "IMG": "SAem_0040.webp"
+  },
+  {
+    "IDX": "SAem_0041",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "슬픈 표정",
+    "ENG": "sad face",
+    "Desc": "She is wearing a sorrowful expression with drooping eyebrows and sad eyes.",
+    "IMG": "SAem_0041.webp"
+  },
+  {
+    "IDX": "SAem_0042",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "눈물 가득",
+    "ENG": "Full of tears",
+    "Desc": "She with eyes glistening with crystal-clear water along the lower lash line.",
+    "IMG": "SAem_0042.webp"
+  },
+  {
+    "IDX": "SAem_0043",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "우는 얼굴",
+    "ENG": "crying face",
+    "Desc": "She is crying softly with tiny, crystal-clear water droplets catching the light on her cheeks and slightly reddened eyes.",
+    "IMG": "SAem_0043.webp"
+  },
+  {
+    "IDX": "SAem_0044",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "통곡",
+    "ENG": "wailing",
+    "Desc": "She is weeping deeply with delicate trails of crystal-clear water running down her wet cheeks, glistening eyes, and a scrunched, distressed expression.",
+    "IMG": "SAem_0044.webp"
+  },
+  {
+    "IDX": "SAem_0045",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "울음 참기",
+    "ENG": "Holding back tears",
+    "Desc": "She is holding back tears with tightly pressed lips, a trembling chin, and eyes shimmering with clear, watery moisture.",
+    "IMG": "SAem_0045.webp"
+  },
+  {
+    "IDX": "SAem_0046",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "우울한 표정",
+    "ENG": "sad expression",
+    "Desc": "He with a gloomy, melancholic expression and downcast eyes.",
+    "IMG": "SAem_0046.webp"
+  },
+  {
+    "IDX": "SAem_0047",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "슬픈 표정",
+    "ENG": "sad face",
+    "Desc": "He is wearing a sorrowful expression with drooping eyebrows and sad eyes.",
+    "IMG": "SAem_0047.webp"
+  },
+  {
+    "IDX": "SAem_0048",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "눈물 가득",
+    "ENG": "Full of tears",
+    "Desc": "He with glistening, tear-filled eyes brimming with unshed tears.",
+    "IMG": "SAem_0048.webp"
+  },
+  {
+    "IDX": "SAem_0049",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "우는 얼굴",
+    "ENG": "crying face",
+    "Desc": "He is crying softly with tears streaming down his cheeks and reddened eyes.",
+    "IMG": "SAem_0049.webp"
+  },
+  {
+    "IDX": "SAem_0050",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "통곡",
+    "ENG": "wailing",
+    "Desc": "He is weeping uncontrollably with heavy tears pouring down his face and a scrunched, distressed expression.",
+    "IMG": "SAem_0050.webp"
+  },
+  {
+    "IDX": "SAem_0051",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "울음 참기",
+    "ENG": "Holding back tears",
+    "Desc": "He is holding back tears with tightly pressed lips, a trembling chin, and glistening wet eyes.",
+    "IMG": "SAem_0051.webp"
+  },
+  {
+    "IDX": "SAem_0052",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "속 상한 얼굴",
+    "ENG": "upset face",
+    "Desc": "She is wearing a hurt, upset expression with slightly furrowed brows and a downturned mouth.",
+    "IMG": "SAem_0052.webp"
+  },
+  {
+    "IDX": "SAem_0053",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "삐친 얼굴",
+    "ENG": "sulking face",
+    "Desc": "She with a sulky, pouting expression, puffed cheeks, and eyes looking away.",
+    "IMG": "SAem_0053.webp"
+  },
+  {
+    "IDX": "SAem_0054",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "화 난 얼굴",
+    "ENG": "angry face",
+    "Desc": "She with an angry expression, knitted eyebrows, and a tense, frowning mouth.",
+    "IMG": "SAem_0054.webp"
+  },
+  {
+    "IDX": "SAem_0055",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "분노하는 얼굴",
+    "ENG": "angry face",
+    "Desc": "She is wearing a furious, enraged expression with deeply furrowed brows, glaring eyes, and clenched teeth.",
+    "IMG": "SAem_0055.webp"
+  },
+  {
+    "IDX": "SAem_0056",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "화 나서 소리치기",
+    "ENG": "Shouting in anger",
+    "Desc": "She is screaming in rage with a wide-open shouting mouth, flared nostrils, and fierce, furious eyes.",
+    "IMG": "SAem_0056.webp"
+  },
+  {
+    "IDX": "SAem_0057",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "화를 참는 얼굴",
+    "ENG": "A face holding back anger",
+    "Desc": "She is suppressing anger with a tightly clenched jaw, pressed lips, and intense, restrained eyes.",
+    "IMG": "SAem_0057.webp"
+  },
+  {
+    "IDX": "SAem_0058",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "째려보는 얼굴",
+    "ENG": "A glaring face",
+    "Desc": "She is glaring sharply with narrowed, piercing eyes and a cold, stern expression.",
+    "IMG": "SAem_0058.webp"
+  },
+  {
+    "IDX": "SAem_0059",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "깜짝 놀란 얼굴",
+    "ENG": "surprised face",
+    "Desc": "She with a startled, shocked expression, wide-open eyes, raised eyebrows, and a slightly parted mouth.",
+    "IMG": "SAem_0059.webp"
+  },
+  {
+    "IDX": "SAem_0060",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "당황하는 얼굴",
+    "ENG": "A flustered face",
+    "Desc": "She is looking flustered and embarrassed with wide, uneasy eyes, slightly raised brows, and an awkward, hesitant expression.",
+    "IMG": "SAem_0060.webp"
+  },
+  {
+    "IDX": "SAem_0061",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "속 상한 얼굴",
+    "ENG": "upset face",
+    "Desc": "He is wearing a hurt, upset expression with slightly furrowed brows and a downturned mouth.",
+    "IMG": "SAem_0061.webp"
+  },
+  {
+    "IDX": "SAem_0062",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "삐친 얼굴",
+    "ENG": "sulking face",
+    "Desc": "He with a sulky, pouting expression, puffed cheeks, and eyes looking away.",
+    "IMG": "SAem_0062.webp"
+  },
+  {
+    "IDX": "SAem_0063",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "화 난 얼굴",
+    "ENG": "angry face",
+    "Desc": "He with an angry expression, knitted eyebrows, and a tense, frowning mouth.",
+    "IMG": "SAem_0063.webp"
+  },
+  {
+    "IDX": "SAem_0064",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "분노하는 얼굴",
+    "ENG": "angry face",
+    "Desc": "He is wearing a furious, enraged expression with deeply furrowed brows, glaring eyes, and clenched teeth.",
+    "IMG": "SAem_0064.webp"
+  },
+  {
+    "IDX": "SAem_0065",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "화 나서 소리치기",
+    "ENG": "Shouting in anger",
+    "Desc": "He is screaming in rage with a wide-open shouting mouth, flared nostrils, and fierce, furious eyes.",
+    "IMG": "SAem_0065.webp"
+  },
+  {
+    "IDX": "SAem_0066",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "화를 참는 얼굴",
+    "ENG": "A face holding back anger",
+    "Desc": "He is suppressing anger with a tightly clenched jaw, pressed lips, and intense, restrained eyes.",
+    "IMG": "SAem_0066.webp"
+  },
+  {
+    "IDX": "SAem_0067",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "째려보는 얼굴",
+    "ENG": "A glaring face",
+    "Desc": "He is glaring sharply with narrowed, piercing eyes and a cold, stern expression.",
+    "IMG": "SAem_0067.webp"
+  },
+  {
+    "IDX": "SAem_0068",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "깜짝 놀란 얼굴",
+    "ENG": "surprised face",
+    "Desc": "He with a startled, shocked expression, wide-open eyes, raised eyebrows, and a slightly parted mouth.",
+    "IMG": "SAem_0068.webp"
+  },
+  {
+    "IDX": "SAem_0069",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "당황하는 얼굴",
+    "ENG": "A flustered face",
+    "Desc": "He is looking flustered and embarrassed with wide, uneasy eyes, slightly raised brows, and an awkward, hesitant expression.",
+    "IMG": "SAem_0069.webp"
+  },
+  {
+    "IDX": "SAem_0070",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "미안한 표정",
+    "ENG": "apologetic expression",
+    "Desc": "She is wearing an apologetic, remorseful expression with slightly tilted brows, soft downcast eyes, and a gentle, regretful mouth.",
+    "IMG": "SAem_0070.webp"
+  },
+  {
+    "IDX": "SAem_0071",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "이해가 안되는 표정",
+    "ENG": "A look of incomprehension",
+    "Desc": "She with a confused, puzzled expression, one raised eyebrow, slightly furrowed forehead, and tilted head.",
+    "IMG": "SAem_0071.webp"
+  },
+  {
+    "IDX": "SAem_0072",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "반가운 표정",
+    "ENG": "A welcoming expression",
+    "Desc": "She is lighting up with a delighted, welcoming smile, bright eager eyes, and an open, warm expression.",
+    "IMG": "SAem_0072.webp"
+  },
+  {
+    "IDX": "SAem_0073",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "싫은 표정",
+    "ENG": "displeased expression",
+    "Desc": "She with a reluctant, displeased expression, slightly crinkled nose, and a hesitant, turned-down mouth.",
+    "IMG": "SAem_0073.webp"
+  },
+  {
+    "IDX": "SAem_0074",
+    "SEX": 2,
+    "CAT": "emotion",
+    "KOR": "몹시 싫은 표정",
+    "ENG": "A look of extreme dislike",
+    "Desc": "She is wearing a strongly repulsed, averse expression with a wrinkled nose, narrowed eyes, and a tense, recoiling mouth.",
+    "IMG": "SAem_0074.webp"
+  },
+  {
+    "IDX": "SAem_0075",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "미안한 표정",
+    "ENG": "apologetic expression",
+    "Desc": "He is wearing an apologetic, remorseful expression with slightly tilted brows, soft downcast eyes, and a gentle, regretful mouth.",
+    "IMG": "SAem_0075.webp"
+  },
+  {
+    "IDX": "SAem_0076",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "이해가 안되는 표정",
+    "ENG": "A look of incomprehension",
+    "Desc": "He with a confused, puzzled expression, one raised eyebrow, slightly furrowed forehead, and tilted head.",
+    "IMG": "SAem_0076.webp"
+  },
+  {
+    "IDX": "SAem_0077",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "반가운 표정",
+    "ENG": "A welcoming expression",
+    "Desc": "Heis  lighting up with a delighted, welcoming smile, bright eager eyes, and an open, warm expression.",
+    "IMG": "SAem_0077.webp"
+  },
+  {
+    "IDX": "SAem_0078",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "싫은 표정",
+    "ENG": "displeased expression",
+    "Desc": "He with a reluctant, displeased expression, slightly crinkled nose, and a hesitant, turned-down mouth.",
+    "IMG": "SAem_0078.webp"
+  },
+  {
+    "IDX": "SAem_0079",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "몹시 싫은 표정",
+    "ENG": "A look of extreme dislike",
+    "Desc": "He is wearing a strongly repulsed, averse expression with a wrinkled nose, narrowed eyes, and a tense, recoiling mouth.",
+    "IMG": "SAem_0079.webp"
+  },
+  {
+    "IDX": "SAbo_0010",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "일반인 체형",
+    "ENG": "Average body type",
+    "Desc": "a man has an average natural build, balanced everyday proportions, a moderate waistline, standard height, and a realistic non-athletic physique.",
+    "IMG": "SAbo_0010.webp"
+  },
+  {
+    "IDX": "SAbo_0011",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "키가 큰 근육질 체형",
+    "ENG": "Tall and muscular build",
+    "Desc": "He is a tall athletic build, broad chiseled shoulders, a tight narrow waist, well-defined chest muscles, and a powerful modelesque stature.",
+    "IMG": "SAbo_0011.webp"
+  },
+  {
+    "IDX": "SAbo_0012",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "키가 큰 배 나온 체형",
+    "ENG": "Tall, pot-bellied body type",
+    "Desc": "He is a tall towering height, broad heavy shoulders, a rounded protruded belly, a thick waistline, and a sturdy dad-bod physique.",
+    "IMG": "SAbo_0012.webp"
+  },
+  {
+    "IDX": "SAbo_0013",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "어린 소년",
+    "ENG": "young boy",
+    "Desc": "He is a fifth-grade boy around ten or eleven years old, with a lean, growing build, longer limbs than a young child, slightly broadened shoulders, youthful pre-teen features, and an energetic, gangly yet compact stature.",
+    "IMG": "SAbo_0013.webp"
+  },
+  {
+    "IDX": "SAbo_0014",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "10대 청소년",
+    "ENG": "teenagers",
+    "Desc": "He is a lanky adolescent build, tall yet slender frame, narrow shoulders, thin arms and legs, and a youthful developing physique.",
+    "IMG": "SAbo_0014.webp"
+  },
+  {
+    "IDX": "SAbo_0015",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "키 작은 체형",
+    "ENG": "short body type",
+    "Desc": "He is a short compact height, small frame, short-limbed proportions, low-stature alignment, and a neat petite physique.",
+    "IMG": "SAbo_0015.webp"
+  },
+  {
+    "IDX": "SAbo_0016",
+    "SEX": 1,
+    "CAT": "body",
+    "KOR": "뚱뚱한 체형",
+    "ENG": "chubby body type",
+    "Desc": "He is a heavily overweight build, broad thick chest, a large voluminous midsection, soft rounded frame, and a bulky plus-size physique.",
+    "IMG": "SAbo_0016.webp"
+  },
+  {
+    "IDX": "SAem_0085",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "너무 놀란 상태",
+    "ENG": "I was so shocked",
+    "Desc": "He caught off-guard by a sudden shock of agonizing pleasure, wide startled eyes trembling in instinctual fear, deeply furrowed brows contorted in pain and ecstasy, teeth subtly clenching behind parted lips, goosebumps on neck, zero shine.",
+    "IMG": "SAem_0085.webp"
+  },
+  {
+    "IDX": "SAem_0087",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "긴장된 순간",
+    "ENG": "A tense moment",
+    "Desc": "He experiencing intense climax under extreme secrecy, tense wide eyes darting sideways in anxiety and fear of being caught, holding back breath with teeth tightly clenched, jawline muscles rigid in high tension, pale fluHed face.",
+    "IMG": "SAem_0087.webp"
+  },
+  {
+    "IDX": "SAem_0094",
+    "SEX": 1,
+    "CAT": "emotion",
+    "KOR": "당황스러움",
+    "ENG": "Embarrassment",
+    "Desc": "He experiencing a deeply unwanted climax, expression of profound confusion and aversion, eyes wide open trembling in betrayal by their own body, gaze turned slightly away in disgust, parted lips frozen in a silent gasp of shock, fluHed cheeks.",
+    "IMG": "SAem_0094.webp"
+  },
+  {
+    "IDX": "SAfs_001",
+    "SEX": 2,
+    "CAT": "Face Skin",
+    "KOR": "세월의 흔적",
+    "ENG": "Faint wrinkles",
+    "Desc": "a Woman; fine subtle facial lines, soft faint smile lines around the mouth, delicate crow's feet near the eyes, natural mature skin texture, slight loss of elasticity, subtle skin folds around nasal bridge, unretouched realistic skin pores, matte natural complexion.",
+    "IMG": "SAfs_001.webp"
+  },
+  {
+    "IDX": "SAfs_002",
+    "SEX": 1,
+    "CAT": "Face Skin",
+    "KOR": "세월의 흔적",
+    "ENG": "Faint wrinkles",
+    "Desc": "a Man, fine subtle facial lines, soft faint smile lines around the mouth, delicate crow's feet near the eyes, natural mature skin texture, slight loss of elasticity, subtle skin folds around nasal bridge, unretouched realistic skin pores, matte natural complexion.",
+    "IMG": "SAfs_002.webp"
+  },
+  {
+    "IDX": "SAfs_003",
+    "SEX": 2,
+    "CAT": "Face Skin",
+    "KOR": "팽팽한 피부",
+    "ENG": "Firm skin",
+    "Desc": "a Woman; smooth taut skin, natural youthful skin elasticity, subtle natural skin sheen, firm facial muscle structure, untextured clear complexion, soft light reflection on cheekbones.",
+    "IMG": "SAfs_003.webp"
+  }
+]
