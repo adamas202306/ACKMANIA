@@ -624,6 +624,10 @@ class CameraAngleView:
     FUNCTION = "generate"
     CATEGORY = "ACKMANIA"
 
+    @classmethod
+    def IS_CHANGED(cls, camera_state, enable=True):
+        return float("NaN")
+
     def generate(self, camera_state, enable=True):
         if not enable:
             return ("",)

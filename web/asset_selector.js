@@ -9,6 +9,26 @@ function displayName(obj) {
     return obj.eng || obj.kor || obj.id || "";
 }
 
+function positionDialogOverNode(d, node) {
+    const rect = app.canvas?.canvas?.getBoundingClientRect();
+    const ds = app.canvas?.ds;
+    const scale = ds?.scale || 1;
+    const ox = ds?.offset?.[0] || 0;
+    const oy = ds?.offset?.[1] || 0;
+    const nw = node?.size?.[0] || 380;
+    const nh = node?.size?.[1] || 560;
+    const cx = (rect && node?.pos) ? rect.left + (node.pos[0] + nw / 2 + ox) * scale : window.innerWidth / 2;
+    const cy = (rect && node?.pos) ? rect.top + (node.pos[1] + nh / 2 + oy) * scale : window.innerHeight / 2;
+    const w = d.offsetWidth || 760;
+    const h = d.offsetHeight || 560;
+    const left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(cx - w / 2)));
+    const top = Math.max(12, Math.min(window.innerHeight - h - 12, Math.round(cy - h / 2)));
+    d.style.margin = "0";
+    d.style.position = "fixed";
+    d.style.left = `${left}px`;
+    d.style.top = `${top}px`;
+}
+
 const NODE_CONFIGS = {
     ACKMANProfileAssetSelector: {
         kind: "profile",
@@ -88,9 +108,9 @@ async function fetchCatalog(kind, force = false) {
 }
 
 function injectStyles() {
-    if (document.getElementById("ackmania-asset-v7-style")) return;
+    if (document.getElementById("ackmania-asset-v8-style")) return;
     const style = document.createElement("style");
-    style.id = "ackmania-asset-v7-style";
+    style.id = "ackmania-asset-v8-style";
     style.textContent = `
 .ack-as-root{display:flex;flex-direction:column;gap:6px;width:100%;height:100%;box-sizing:border-box;padding:4px;overflow:hidden;contain:layout style;font:12px/1.25 "Segoe UI",Arial,sans-serif;color:var(--input-text,#ddd);background:transparent;user-select:none}
 .ack-as-top{display:flex;justify-content:flex-end;align-items:center;gap:6px;flex:0 0 auto}
@@ -102,7 +122,7 @@ function injectStyles() {
 .ack-as-selected-box{flex:0 0 auto;background:var(--comfy-input-bg,#252525);border:1px solid var(--border-color,#444);border-radius:4px;padding:5px 7px;min-height:76px;max-height:92px;display:flex;flex-direction:column;gap:5px;box-sizing:border-box;overflow:hidden}
 .ack-as-selected-head{display:flex;justify-content:space-between;align-items:center;flex:0 0 auto}
 .ack-as-selected-title{font-weight:700;font-size:11px;color:var(--fg-color,#e0e0e0)}
-.ack-as-clear{background:#8b2626;color:#f5f5f5;border:1px solid #a83838;border-radius:3px;padding:1px 8px;font-size:10px;font-weight:700;cursor:pointer}
+.ack-as-clear{background:#8b2626;color:#f5f5f5;border:1px solid #a83838;border-radius:4px;padding:1px 8px;font-size:10px;font-weight:700;cursor:pointer}
 .ack-as-clear:hover{background:#a93232}
 .ack-as-badges{display:flex;flex-wrap:wrap;align-content:flex-start;gap:4px;flex:1 1 auto;overflow-y:auto;min-height:44px}
 .ack-badge{padding:2px 7px;border-radius:999px;font-size:10px;line-height:1.2;font-weight:600;color:#fff;cursor:pointer;border:1px solid rgba(255,255,255,.15);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -111,10 +131,10 @@ function injectStyles() {
 .ack-badge:hover{filter:brightness(1.15)}
 .ack-as-bar{display:flex;justify-content:space-between;align-items:center;gap:6px;flex:0 0 auto;border-top:1px solid var(--border-color,#444);padding-top:5px}
 .ack-as-tabs{display:flex;gap:4px;flex-wrap:wrap}
-.ack-as-tab{padding:3px 7px;border-radius:3px;border:1px solid var(--border-color,#555);background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#ccc);font-size:11px;font-weight:600;cursor:pointer}
+.ack-as-tab{padding:3px 7px;border-radius:4px;border:1px solid var(--border-color,#555);background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#ccc);font-size:11px;font-weight:600;cursor:pointer}
 .ack-as-tab.active{background:#3a5b82;color:#fff;border-color:#5b83b3}
-.ack-as-cat{flex:1 1 95px;max-width:170px;padding:3px 6px;border:1px solid var(--border-color,#555);border-radius:3px;background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#ddd);font-size:11px;font-weight:600}
-.ack-as-grid{flex:1 1 auto;min-height:140px;overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px;background:var(--comfy-menu-bg,#1d1d1d);border:1px solid var(--border-color,#444);border-radius:3px;align-content:start;box-sizing:border-box}
+.ack-as-cat{flex:1 1 95px;max-width:170px;padding:3px 6px;border:1px solid var(--border-color,#555);border-radius:4px;background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#ddd);font-size:11px;font-weight:600}
+.ack-as-grid{flex:1 1 auto;min-height:140px;overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px;background:var(--comfy-menu-bg,#1d1d1d);border:1px solid var(--border-color,#444);border-radius:4px;align-content:start;box-sizing:border-box}
 .ack-as-tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px;border-radius:4px;cursor:pointer;border:1px solid transparent;background:var(--comfy-input-bg,#262626);transition:background .12s,border-color .12s}
 .ack-as-tile:hover{background:#30353d;border-color:#555}
 .ack-as-tile.selected{background:#264631;border-color:#52b86a}
@@ -126,10 +146,10 @@ function injectStyles() {
 .ack-as-footer{flex:0 0 auto;display:flex;justify-content:flex-end;align-items:center;padding:2px 2px 0}
 .ack-as-edit-link{color:#7eb6f5;font-size:11px;text-decoration:underline;cursor:pointer}
 .ack-as-edit-link:hover{color:#a8d1ff}
-dialog.ack-ed-dlg{width:760px;max-width:94vw;max-height:88vh;padding:14px;background:var(--comfy-menu-bg,#222);color:var(--input-text,#ddd);border:1px solid var(--border-color,#555);border-radius:6px;font:12px/1.35 "Segoe UI",Arial,sans-serif;box-sizing:border-box}
+dialog.ack-ed-dlg{width:760px;max-width:94vw;max-height:88vh;padding:16px;background:var(--comfy-menu-bg,#252525);color:var(--input-text,#ddd);border:1px solid var(--border-color,#666);border-radius:8px;box-shadow:0 12px 32px rgba(0,0,0,.55);font:12px/1.35 "Segoe UI",Arial,sans-serif;box-sizing:border-box}
 dialog.ack-ed-dlg::backdrop{background:rgba(0,0,0,.55)}
 .ack-ed-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;border-bottom:1px solid var(--border-color,#444);padding-bottom:8px}
-.ack-ed-body{display:grid;grid-template-columns:240px 1fr;gap:12px;height:460px;max-height:65vh}
+.ack-ed-body{display:grid;grid-template-columns:240px 1fr;gap:12px;height:460px;max-height:64vh}
 .ack-ed-left{display:flex;flex-direction:column;gap:6px;overflow:hidden}
 .ack-ed-list{flex:1 1 auto;overflow-y:auto;border:1px solid var(--border-color,#444);border-radius:4px;background:#1a1a1a}
 .ack-ed-item{padding:6px 8px;cursor:pointer;border-bottom:1px solid #2b2b2b;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -138,24 +158,23 @@ dialog.ack-ed-dlg::backdrop{background:rgba(0,0,0,.55)}
 .ack-ed-right{display:flex;flex-direction:column;gap:7px;overflow-y:auto;padding-right:4px}
 .ack-ed-row{display:flex;flex-direction:column;gap:3px}
 .ack-ed-row label{font-size:11px;font-weight:600;color:#bbb}
-.ack-ed-row input,.ack-ed-row select,.ack-ed-row textarea{width:100%;box-sizing:border-box;padding:5px 7px;background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#eee);border:1px solid var(--border-color,#555);border-radius:3px;font:12px "Segoe UI",Arial,sans-serif}
+.ack-ed-row input,.ack-ed-row select,.ack-ed-row textarea{width:100%;box-sizing:border-box;padding:6px 8px;background:var(--comfy-input-bg,#2b2b2b);color:var(--input-text,#eee);border:1px solid var(--border-color,#555);border-radius:4px;font:12px "Segoe UI",Arial,sans-serif}
 .ack-ed-imgrow{display:flex;gap:6px;align-items:center}
 .ack-ed-imgrow input{flex:1 1 auto}
-.ack-ed-preview{width:84px;height:84px;border:1px solid #444;background:#161616;border-radius:3px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:10px;color:#777}
+.ack-ed-preview{width:84px;height:84px;border:1px solid #444;background:#161616;border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:10px;color:#777}
 .ack-ed-preview img{width:100%;height:100%;object-fit:cover}
-.ack-ed-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;border-top:1px solid var(--border-color,#444);padding-top:8px}
-.ack-ed-btn{padding:5px 12px;border-radius:4px;border:1px solid #555;background:#333;color:#eee;font-size:12px;font-weight:600;cursor:pointer}
-.ack-ed-btn:hover{background:#444}
-.ack-ed-btn.primary{background:#2f6aa8;border-color:#4684c4;color:#fff}
+.ack-ed-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;border-top:1px solid var(--border-color,#444);padding-top:10px}
+.ack-ed-btn{padding:6px 14px;border-radius:6px;border:1px solid #5a5a5a;background:#3a3a3a;color:#eee;font:600 12px "Segoe UI",Arial,sans-serif;cursor:pointer}
+.ack-ed-btn:hover{filter:brightness(1.12)}
+.ack-ed-btn.primary{background:#2f6aa8;border-color:#4a89cc;color:#fff}
 .ack-ed-btn.danger{background:#8b2626;border-color:#a83838;color:#fff}
-.ack-ed-msg{font-size:11px;color:#9cd49c;min-height:16px}
+.ack-ed-msg{font-size:11.5px;color:#9cd49c;min-height:16px}
 `;
     document.head.appendChild(style);
 }
 
 function hideWidget(widget) {
     if (!widget) return;
-    widget.hidden = true;
     widget.computeSize = () => [0, -4];
     widget.draw = () => {};
     if (widget.inputEl) widget.inputEl.style.display = "none";
@@ -171,13 +190,11 @@ function parseState(raw, cfg) {
                 selected: Array.isArray(obj.selected) ? obj.selected : [],
             };
         }
-    } catch {
-        // fallback
-    }
+    } catch {}
     return { tab: cfg.defaultTab, cat: "", selected: [] };
 }
 
-async function openProfileEditor(cfg, initialTab, onSaved) {
+async function openProfileEditor(node, cfg, initialTab, onSaved) {
     const dlg = document.createElement("dialog");
     dlg.className = "ack-ed-dlg";
     document.body.append(dlg);
@@ -195,7 +212,7 @@ async function openProfileEditor(cfg, initialTab, onSaved) {
     const title = document.createElement("strong");
     title.textContent = "Profile JSON Editor";
     const dsSelect = document.createElement("select");
-    dsSelect.style.cssText = "padding:4px 8px;background:#2b2b2b;color:#eee;border:1px solid #555;border-radius:3px";
+    dsSelect.style.cssText = "padding:5px 8px;background:#2b2b2b;color:#eee;border:1px solid #555;border-radius:4px";
     for (const ds of cfg.datasets) {
         const opt = document.createElement("option");
         opt.value = ds.key;
@@ -212,11 +229,11 @@ async function openProfileEditor(cfg, initialTab, onSaved) {
     const left = document.createElement("div");
     left.className = "ack-ed-left";
     const searchRow = document.createElement("div");
-    searchRow.style.cssText = "display:flex;gap:4px";
+    searchRow.style.cssText = "display:flex;gap:6px";
     const searchInput = document.createElement("input");
     searchInput.type = "text";
     searchInput.placeholder = IS_KO ? "검색 (KOR/ENG/CAT/IDX)" : "Search (KOR/ENG/CAT/IDX)";
-    searchInput.style.cssText = "flex:1;padding:4px 6px;background:#2b2b2b;color:#eee;border:1px solid #555;border-radius:3px";
+    searchInput.style.cssText = "flex:1;padding:5px 8px;background:#2b2b2b;color:#eee;border:1px solid #555;border-radius:4px";
     const newBtn = document.createElement("button");
     newBtn.type = "button";
     newBtn.className = "ack-ed-btn primary";
@@ -435,6 +452,7 @@ async function openProfileEditor(cfg, initialTab, onSaved) {
             fillForm(selectedIndex >= 0 ? rows[selectedIndex] : null);
             renderList();
             msgEl.textContent = `${data.filename} (${rows.length})`;
+            positionDialogOverNode(dlg, node);
         } catch (err) {
             msgEl.textContent = err.message;
         }
@@ -512,11 +530,12 @@ async function openProfileEditor(cfg, initialTab, onSaved) {
     closeBtn.onclick = () => dlg.close();
     dlg.onclose = () => dlg.remove();
     dlg.showModal();
+    positionDialogOverNode(dlg, node);
     await loadDataset();
 }
 
 app.registerExtension({
-    name: "ACKMANIA.AssetSelectors.V7",
+    name: "ACKMANIA.AssetSelectors.V8",
     async beforeRegisterNodeDef(NodeType, nodeData) {
         const cfg = NODE_CONFIGS[nodeData.name];
         if (!cfg) return;
@@ -747,7 +766,7 @@ app.registerExtension({
 
             editLink.onclick = (e) => {
                 e.preventDefault();
-                openProfileEditor(cfg, state.tab, async () => {
+                openProfileEditor(node, cfg, state.tab, async () => {
                     catalog = await fetchCatalog(cfg.kind, true);
                     reloadUI();
                 });

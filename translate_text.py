@@ -348,51 +348,52 @@ def translate_selective(text,source,target,scope,provider="DeepL API Free",local
         engine.update({"backend":local_backend,"model":model,"sp_idx":resolved_idx,"sp_hash":hash_value(active_prompt)})
     else:
         engine={"engine":"deepl-api-free-v3"}
-    cache_key=(hash_value(engine),source,target,text)
+    eng_hash=hash_value(engine)
     with lock_for(scope):
-        last=LAST_RESULT_CACHE.get(scope)
-        if last and last[0]==cache_key:
-            event["action"]="reuse"
-            return last[1]
-        # Always run selective language detection first so already-target-language text (e.g. 3300 chars of English) is NEVER sent to LLM!
         records,selected,c_translate=build_plan(text,source,target,cfg,classifier)
         if not selected:
             event["action"]="bypass"
-            LAST_RESULT_CACHE[scope]=(cache_key,text)
             return text
+        only_source_text="\n".join(r["send"] for r in selected)
+        source_cache_key=(eng_hash,source,target,only_source_text)
+        last=LAST_RESULT_CACHE.get(scope)
         if provider=="localhost" and translator is None:
-            event["action"]="translate"
-            # Group contiguous selected source-language segments so we make ONE single 1-shot LLM call for only the source-language text!
-            only_source_text="\n".join(r["send"] for r in selected)
-            user_msg=(
-                f"Translate the following text from {source} into {target}. "
-                "Return ONLY the final translated output without any headers, labels, or explanations.\n\n"
-                + only_source_text
-            )
-            out_text=local_chat(cfg,local_backend,model,user_msg,prompt_idx=resolved_idx).strip()
-            # Place the single translated block at the first selected slot and clear remaining selected slots
+            if last and last[0]==source_cache_key and isinstance(last[1],str):
+                event["action"]="reuse"
+                out_text=last[1]
+            else:
+                event["action"]="translate"
+                user_msg=(
+                    f"Translate the following text from {source} into {target}. "
+                    "Return ONLY the final translated output without any headers, labels, or explanations.\n\n"
+                    + only_source_text
+                )
+                out_text=local_chat(cfg,local_backend,model,user_msg,prompt_idx=resolved_idx).strip()
+                LAST_RESULT_CACHE[scope]=(source_cache_key,out_text)
             first_id=selected[0]["id"]
             c_translate[first_id]=selected[0]["prefix"]+out_text+selected[-1]["suffix"]
             for r in selected[1:]:
                 c_translate[r["id"]]=""
-            result="".join(c_translate[r["id"]] for r in records)
-            LAST_RESULT_CACHE[scope]=(cache_key,result)
-            return result
-        missing=[]
-        for record in selected:
-            if record["send"] not in missing:
-                missing.append(record["send"])
-        event["action"]="translate"
-        if translator: outputs=translator(missing,source,target)
-        else: outputs=deep_translate(missing,source,target,cfg)
-        if not isinstance(outputs,list) or len(outputs)!=len(missing) or any(not isinstance(v,str) or not v.strip() for v in outputs):
-            raise TranslationError("Translation response count or content mismatch.")
-        translated=dict(zip(missing,outputs))
+            return "".join(c_translate[r["id"]] for r in records)
+        # DeepL / custom translator path: reuse cached sentence map if source-language text is unchanged
+        if last and last[0]==source_cache_key and isinstance(last[1],dict):
+            event["action"]="reuse"
+            translated=last[1]
+        else:
+            missing=[]
+            for record in selected:
+                if record["send"] not in missing:
+                    missing.append(record["send"])
+            event["action"]="translate"
+            if translator: outputs=translator(missing,source,target)
+            else: outputs=deep_translate(missing,source,target,cfg)
+            if not isinstance(outputs,list) or len(outputs)!=len(missing) or any(not isinstance(v,str) or not v.strip() for v in outputs):
+                raise TranslationError("Translation response count or content mismatch.")
+            translated=dict(zip(missing,outputs))
+            LAST_RESULT_CACHE[scope]=(source_cache_key,translated)
         for record in selected:
             c_translate[record["id"]]=record["prefix"]+translated[record["send"]].strip()+record["suffix"]
-        result="".join(c_translate[r["id"]] for r in records)
-        LAST_RESULT_CACHE[scope]=(cache_key,result)
-        return result
+        return "".join(c_translate[r["id"]] for r in records)
 
 def translate_logged(*args,**kwargs):
     started=time.perf_counter();event={"action":"translate"}

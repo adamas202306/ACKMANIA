@@ -353,9 +353,9 @@ app.registerExtension({
         host.append(outer);
         const enableWidget = node.widgets?.find(w => w.name === "enable");
         if (enableWidget) {
-            enableWidget.hidden = true;
             enableWidget.computeSize = () => [0, -4];
             enableWidget.draw = () => {};
+            enableWidget.serializeValue = () => Boolean(enableWidget.value);
             if (enableWidget.inputEl) enableWidget.inputEl.style.display = "none";
         }
         const enableRow = document.createElement("div");
@@ -656,6 +656,7 @@ app.registerExtension({
             state.azimuth = azimuth(state.azimuth);
             state.language = lang;
             widget.value = JSON.stringify(state);
+            widget.callback?.(widget.value);
             sync();
             node.graph?.change?.();
             node.setDirtyCanvas(true, true);
