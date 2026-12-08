@@ -124,7 +124,8 @@ ACKMAN Text Box 를 기준으로 3개의 asset select nodes와 Camera Angle View
 
 ## ACKMAN Monitoring Node.
 ### 주요 기능
-<monitoring_node.webp>
+<img width="3605" height="2030" alt="monitoring node" src="https://github.com/user-attachments/assets/c604dff0-de8c-477d-835d-c6530f736ffa" />
+
 - 다른 노드의 출력값을 확인하거나 분기 처리하는 용도. (기존의 '미리보기 아무거나'와 같은 목적이나 문자열 출력만 지원함)
 - 특징 1) 최대 3개의 입력값을 받아서 그 중 토글 스위치로 선택한 입력노드의 값을 출력. (스위칭 기능 지원)
 - 특징 2) comfyUI 캐시 재사용 옵션을 차단하고, 무조건 입력값을 재확인하도록 해서 누락없는 출력값 확인 가능.
