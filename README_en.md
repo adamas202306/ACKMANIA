@@ -72,16 +72,20 @@ By simulating a camera, you can set the composition, angle, and distance from th
 <img width="1336" height="752" alt="k_0_13" src="https://github.com/user-attachments/assets/1c2bb1cd-028f-42cf-82f9-8a7bafb5c2b7" />
 <img width="848" height="1184" alt="k_0_05" src="https://github.com/user-attachments/assets/8cf9e3d1-d734-4f3d-bd5a-7ea11f4bdc52" />
 
-### Major Changes
-- Name change: ACKMAN Camera Angle View
-- Improvements to the algorithms for calculating camera composition, angle, direction, and focal length
-- Added "Focus On..." option
-- Added a toggle button to enable/disable (On/Off) nodes
+### Key Updates (Rev 0.3)
+- Renamed to: ACKMAN Camera Angle View
+- Improved algorithms for calculating camera composition, angle, orientation, and focal length
+- Added 'Focus On...' option
+- Added a toggle button to enable/disable (On/Off) the node
+
+### Key Updates (Rev 0.4)
+- Fixed an error related to cache reuse in the ACKMAN Camera Angle View node
+- Implemented full English UI
+- Added new feature: ACKMAN Monitoring Node
 
 ## ACKMAN Asset Selector Series.
 ### Key Features
 <img width="1899" height="819" alt="asset_series" src="https://github.com/user-attachments/assets/41d7024b-0ef5-4ef7-a275-6af195ae2fe2" />
-
 
 #### [1] ACKMAN Profile Asset Selector.
 - Supports character attributes such as body type, hairstyle, clothing, skin condition, and facial expressions.
@@ -114,6 +118,14 @@ By simulating a camera, you can set the composition, angle, and distance from th
 - Provides a feature to selectively reuse sentence translations. 
   > If the same translation request is received for a sentence that has already been processed, the cached translation result is retrieved instead of reprocessing it, resulting in a much faster response time.
 
+## ACKMAN Monitoring Node.
+### Key Features
+<img width="3605" height="2030" alt="monitoring node" src="https://github.com/user-attachments/assets/c604dff0-de8c-477d-835d-c6530f736ffa" />
+
+- Designed for monitoring the outputs of other nodes or for branching logic. (Serves a similar purpose to existing "preview any" nodes, but supports string output only.)
+- Feature 1) Accepts up to 3 inputs and outputs the value from the specific input node selected via a toggle switch. (Includes switching functionality.)
+- Feature 2) Disables ComfyUI cache reuse, forcing a re-evaluation of the input values ​​to ensure that no output data is missed or overlooked.
+- 
 ## Why I Made It
 
 These nodes were created because adjusting the composition during the image generation process with ComfyUI was very cumbersome, and setting up the characters and backgrounds each time was inconvenient—the goal was to make the process easier and more intuitive. Since my laptop isn’t very powerful, this is the first node I developed specifically for Krea2. I made it compatible with ZTB, Qwen Image, and Flux as well, but since it’s my first attempt, it doesn’t look very polished.
