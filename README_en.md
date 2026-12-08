@@ -122,7 +122,7 @@ By simulating a camera, you can set the composition, angle, and distance from th
 ### Key Features
 <img width="3605" height="2030" alt="monitoring node" src="https://github.com/user-attachments/assets/c604dff0-de8c-477d-835d-c6530f736ffa" />
 
-- Designed for monitoring the outputs of other nodes or for branching logic. (Serves a similar purpose to existing "preview any" nodes, but supports string output only.)
+- Designed for monitoring the outputs of other nodes or for branching logic. (Serves a similar purpose to existing "preview anything" nodes, but supports string output only.)
 - Feature 1) Accepts up to 3 inputs and outputs the value from the specific input node selected via a toggle switch. (Includes switching functionality.)
 - Feature 2) Disables ComfyUI cache reuse, forcing a re-evaluation of the input values ​​to ensure that no output data is missed or overlooked.
 - 
