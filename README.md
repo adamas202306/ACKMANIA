@@ -76,11 +76,16 @@ ACKMAN Text Box 를 기준으로 3개의 asset select nodes와 Camera Angle View
 <img width="848" height="1184" alt="k_0_05" src="https://github.com/user-attachments/assets/8cf9e3d1-d734-4f3d-bd5a-7ea11f4bdc52" />
 
 
-### 주요 수정내용
+### 주요 수정내용 (Rev 0.3)
 - 명칭 변경: ACKMAN 카메라 앵글 뷰(ACKMAN Camera Angle View)
 - 카메라 구도, 각도, 방향, 초점 거리 계산 알고리즘 개선
 - 'Focus On...' 옵션 추가
 - 노드 활성화/비활성화(On/Off) 토글 버튼 추가
+
+### 주요 수정내용 (Rev 0.4)
+- ACKMAN Camera Angle View 노드의 캐시 재사용 오류 수정.
+- 그외 영어 UI 전체 반영.
+- 신규 기능 추가: ACKMAN Monitoring Node.
 
 ## ACKMAN Asset Selector Series.
 ### 주요 기능
@@ -117,12 +122,17 @@ ACKMAN Text Box 를 기준으로 3개의 asset select nodes와 Camera Angle View
 - 문장 번역을 선택적으로 재사용하는 기능 제공. 
   > 이미 처리된 문장에 대해 동일한 번역 요청이 다시 들어올 경우, 새로 처리하는 대신 캐시된 번역 결과를 불러오므로 응답 속도가 훨씬 빠름.
 
-## 만든 이유
+## ACKMAN Monitoring Node.
+### 주요 기능
+<monitoring_node.webp>
+- 다른 노드의 출력값을 확인하거나 분기 처리하는 용도. (기존의 '미리보기 아무거나'와 같은 목적이나 문자열 출력만 지원함)
+- 특징 1) 최대 3개의 입력값을 받아서 그 중 토글 스위치로 선택한 입력노드의 값을 출력. (스위칭 기능 지원)
+- 특징 2) comfyUI 캐시 재사용 옵션을 차단하고, 무조건 입력값을 재확인하도록 해서 누락없는 출력값 확인 가능.
 
+## 만든 이유
 이 노드들은 ComfyUI를 사용해 이미지 생성 과정에서 화면 구도 조정이 매우 번거롭고, 매번 캐릭터와 배경 설정이 불편해서 좀더 쉽게 직관적으로 설정할 수 있도록 하기 위해서 만들어졌습니다. 제 노트북 사양이 좋지 못해서 Krea2 에 맞춰 개발한 첫번째 노드입니다. ZTB, Qwen Image, Flux 에도 적용 가능하도록 하였지만 첫 작업이라 예쁘지는 않습니다.
 
 ## 라이선스
-
 ACKMAN 소유 노드, 문서, 예시, 워크플로우, 프로젝트 내 에셋 등은 GNU GPL v3.0 (`GPL-3.0-only`)으로 배포됩니다. [GPL-3.0 조건](../LICENSE)에 따라 사용, 학습, 수정, 재배포할 수 있으며 상업적 이용도 가능합니다. 수정본을 배포할 때는 GPL-3.0을 따르고 필요한 라이선스와 저작권 고지를 유지해야 합니다.
 
 외부 모델, 체크포인트, LoRA, 라이브러리, 도구, 서비스는 각각의 라이선스와 이용 조건을 따릅니다. 특정 모델이나 에셋을 사용하거나 그 결과물을 공유·판매하기 전에 해당 조건을 확인하세요.
